@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: 'How far is the venue from Glacier National Park?',
-    answer: 'We are approximately 45 minutes from Glacier National Park and 25 minutes from Glacier Park International Airport.',
+    answer: 'We are less than 45 minutes from Glacier National Park and 25 minutes from Glacier Park International Airport.',
   },
   {
     question: 'Does the Montana micro wedding venue have onsite lodging?',

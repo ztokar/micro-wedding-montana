@@ -41,9 +41,9 @@ export default function WhyChoose() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-light mb-6 leading-tight">
-            What North Star Ranch Gives
+            A Montana Ranch Wedding
             <span className="block italic font-normal mt-2 text-sage-700">
-              a Destination Wedding Group
+              for a Destination Group
             </span>
           </h2>
         </motion.div>

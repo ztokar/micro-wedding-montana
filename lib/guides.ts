@@ -53,78 +53,102 @@ export const guides: Guide[] = [
   {
     slug: "all-inclusive-micro-wedding-packages-montana",
     eyebrow: "Package Planning",
-    title: "What Is Included in All-Inclusive Micro Wedding Packages in Montana?",
-    seoTitle: "Compare All-Inclusive Micro Wedding Packages in Montana Without Hidden Costs | North Star Ranch",
-    description: "A practical way to compare Montana micro wedding packages without being surprised by missing lodging, meals, vendors, or event costs.",
+    title: "Montana Wedding Packages, and What All-Inclusive Really Includes",
+    seoTitle: "Montana Wedding Packages | What Micro and All-Inclusive Packages Include | North Star Ranch",
+    description: "What Montana wedding packages and micro wedding packages include and leave out: lodging, food, vendors, fees, minimum stays and Montana's 8% lodging tax.",
     hero: "/images/ranch-wedding.jpg",
     heroAlt: "Outdoor wedding gathering at North Star Ranch in Whitefish Montana",
-    readTime: "6 minute read",
-    updated: "June 14, 2026",
-    quickAnswer: "An all-inclusive Montana micro wedding package should clearly state what happens at the venue, where guests sleep, who handles each vendor, and which costs still sit outside the package. The word all-inclusive is not a standard promise, so compare the written details instead of the label.",
+    readTime: "7 minute read",
+    updated: "December 9, 2026",
+    quickAnswer: "Montana wedding packages come in two main kinds. Venue packages bundle the site, the beds and sometimes the meals; planner packages bundle vendors like the photographer and officiant. At North Star Ranch we quote the venue and lodging for your dates, and you choose your own vendors.",
     sections: [
       {
-        id: "meaning",
-        heading: "What an All-Inclusive Montana Wedding Venue May Include",
+        id: "include",
+        heading: "What Montana wedding packages usually include",
         paragraphs: [
-          "Some Montana wedding packages cover the venue, ceremony, reception, and a short list of wedding-day services. Others include lodging, meals, planning, flowers, photography, and several days of activities. Both may use the same all-inclusive label.",
-          "Ask for one written list that separates included items, optional upgrades, and outside vendors. That list matters more than the package name. Bring these [questions to ask a wedding venue](/guides/questions-to-ask-a-wedding-venue) to every call."
+          "The same word covers very different bundles. A Montana lodge's intimate package may list the ceremony site, an officiant and photos, while a guest ranch builds the wedding into nightly rates with meals and activities.",
+          "We would line up every quote, ours included, in one table like this before comparing prices. Bring our [questions to ask a wedding venue](/guides/questions-to-ask-a-wedding-venue) to every call."
         ],
         table: {
-          headers: ["Area", "What to confirm", "Why it matters"],
+          headers: ["Part of the wedding", "Venue package", "Planner package", "Ask in writing"],
           rows: [
-            ["Venue", "Ceremony, reception, setup, cleanup, hours", "A short rental window can change the whole day"],
-            ["Lodging", "Rooms, nights, guest capacity, check-in", "Destination guests need a clear place to land"],
-            ["Food", "Meals, drinks, service staff, gratuity", "Food is often the largest unclear add-on"],
-            ["Vendors", "Planner, officiant, photographer, florist", "Included may mean referred, not paid for"],
-            ["Weather", "Indoor backup, tent rules, heaters", "Montana weather can change quickly"]
+            ["Ceremony site", "Usually included", "Sometimes a partner venue", "Hours, setup and weather backup"],
+            ["Guest lodging", "Often included or required", "Rarely included", "Rooms, nights and minimum stay"],
+            ["Food and bar", "Sometimes included", "Often excluded", "Who serves alcohol under Montana rules"],
+            ["Photographer and officiant", "Often extra", "Usually included", "Hours and who you hire"],
+            ["Coordination", "Varies", "Usually included", "Day-of or full planning"],
+            ["Tax, service charge and tips", "Often added on top", "Varies", "Every fee as its own line"]
           ]
-        }
+        },
+        image: { src: "/images/north-star-ranch-chalet-living-room.jpg", alt: "Chalet living room at North Star Ranch, lodging that can be part of a Montana wedding package" }
       },
       {
-        id: "lodging",
-        heading: "Treat Lodging as Part of the Wedding Plan",
+        id: "micro",
+        heading: "Micro wedding packages and what a small package covers",
         paragraphs: [
-          "For a destination micro wedding, lodging changes more than the sleeping arrangements. It affects transportation, meals, time with guests, and whether the celebration feels relaxed. If you are weighing a rented house instead, our guide to an [Airbnb wedding](/guides/airbnb-wedding) covers what the rules allow.",
-          "North Star Ranch is a private 40-acre retreat near Whitefish with a five-bedroom chalet, four cabins, and an eight-room lodge. Couples considering the ranch should ask which accommodations are available for their dates and how lodging connects to the wedding plan. Once the rooms are set, our [wedding welcome bag ideas](/guides/wedding-welcome-bag-ideas) cover what to leave in each one."
+          "A micro wedding package is built for a short list, often 30 to 50 guests at most. Planner-run packages tend to name a coordinator, photographer, officiant, florist and baker; ceremony-only packages give you the site and chairs and sell the rest as add-ons.",
+          "A commenter in an [r/Weddingsunder10k thread on all-inclusive packages](https://www.reddit.com/r/Weddingsunder10k/comments/1satxpd/allinclusive_wedding_packages/) summed up the venue side: \"often they're the venue/reception side of stuff and you have to pick up photo/officiant etc.\" We think that is the honest way to read most venue packages."
+        ]
+      },
+      {
+        id: "leave-out",
+        heading: "What all-inclusive wedding packages in Montana leave out",
+        paragraphs: [
+          "Read the fine print for the same five gaps: tax and service charges, lodging, catering, a planner and rentals. One Montana lodge package that includes an officiant and photos still says its starting price does not include lodging.",
+          "One bride in a [thread on per-person pricing](https://www.reddit.com/r/weddingplanning/comments/1ssnelc/those_sharing_their_cost_per_plate_or_per_person/) wrote that her \"Service fee for me was 20% and then we had taxes.\" Ask for every fee as its own line before you sign."
+        ]
+      },
+      {
+        id: "weekend",
+        heading: "A Montana weekend wedding package with lodging",
+        paragraphs: [
+          "Packages tied to staying on site often carry a two-night minimum, and some intimate packages run Monday to Thursday only. Guests who sleep elsewhere may pay extra to attend.",
+          "In our view a lodging package is worth it for a destination micro wedding, because the beds are the hardest part for guests to arrange. At North Star Ranch, guests sleep on the property in the chalet, cabins and lodge. Just confirm how many people can sleep on site and for how many nights.", "Weighing a rented house instead? Our guide to an [Airbnb wedding](/guides/airbnb-wedding) covers what the rules allow.", "Once the rooms are set, our [wedding welcome bag ideas](/guides/wedding-welcome-bag-ideas) cover what to leave in each one."
         ],
-        bullets: [
-          "Confirm how many guests can stay onsite.",
-          "Ask whether lodging is included or booked separately.",
-          "Check arrival and departure times before planning group meals.",
-          "Find out where guests who stay elsewhere should meet."
+        image: { src: "/images/north-star-ranch-cabin-deck-grill.jpg", alt: "Cabin deck with a grill at North Star Ranch, part of a Montana wedding weekend package with lodging" }
+      },
+      {
+        id: "tax",
+        heading: "Montana ranch wedding packages and the 8% lodging tax",
+        paragraphs: [
+          "Montana has no general sales tax, but lodging is taxed. The state's [Department of Revenue](https://mtrevenue.gov/taxes/miscellaneous/lodging-facility) says \"Montana charges a combined 8% lodging facility sales and use tax\" on stays under 30 days, and guest ranches, resorts and vacation rentals all count.",
+          "Banquet and meeting space is not taxable lodging, so a package that mixes rooms and event space should show the two separately. We would ask for that split in the quote."
         ]
       },
       {
         id: "questions",
-        heading: "Questions to Ask Every Montana Wedding Venue Before Comparing Prices",
+        heading: "Questions to ask before you compare package prices",
         paragraphs: [
-          "A lower starting price is not automatically the lower final cost. Ask every venue the same questions, then compare the full experience you are buying."
+          "We would compare totals, never starting prices. Ask every venue the same questions."
         ],
         bullets: [
-          "What does the package remove from our planning list?",
           "Which vendors must we hire and pay separately?",
-          "Are taxes, service fees, gratuities, and cleanup included?",
-          "What happens if weather changes the ceremony plan?",
-          "Can guests stay onsite, and for how many nights?",
-          "Is the package built for a wedding day or a wedding weekend?"
+          "Are tax, service charges, tips and cleaning included?",
+          "How many guests can sleep on site, and is there a minimum stay?",
+          "Can outside caterers or a private chef work here?",
+          "What happens if weather moves the ceremony indoors?",
+          "Is the package built for one day or a whole weekend?"
         ]
       },
       {
-        id: "fit",
-        heading: "When a Private Ranch and Lodge Make Sense",
+        id: "north-star-ranch",
+        heading: "How North Star Ranch quotes a micro wedding",
         paragraphs: [
-          "A private ranch is a strong fit when the couple wants a small guest list, onsite lodging, and easy access to Whitefish and Glacier National Park. It is less about adding every possible service and more about keeping the important parts in one place.",
-          "Explore the private Montana micro wedding setting at [North Star Ranch](/#contact), then ask for the current package details before comparing it with other options. To see what couples usually spend, read the [Montana micro wedding cost guide](/guides/montana-micro-wedding-cost)."
-        ]
+          "North Star Ranch does not publish a package price; we quote the venue and the lodging for your dates: 40 private acres near Whitefish, a five-bedroom chalet, four cabins, an eight-room lodge and the Great Room, and the whole ranch can be rented.",
+          "You hire the photographer, the food and the officiant directly, and you pick them. Real local prices are in our [Montana micro wedding cost guide](/guides/montana-micro-wedding-cost).",
+          "See how a [Montana micro wedding](/) works here.", "[Ask about your dates](/#contact) and we will tell you what the ranch can host."
+        ],
+        image: { src: "/images/north-star-ranch-great-room.jpg", alt: "The Great Room at North Star Ranch near Whitefish, Montana, where a micro wedding reception happens" }
       }
     ],
     faqs: [
-      { question: "Does all-inclusive always include lodging?", answer: "No. Some packages include lodging, while others only make it available. Ask for the room count, number of nights, and separate lodging cost in writing." },
-      { question: "Does all-inclusive include every wedding vendor?", answer: "Not always. A package may include selected vendors, vendor coordination, or only a preferred-vendor list. Confirm who is hired and who pays each invoice." },
-      { question: "Should we compare packages by starting price?", answer: "Compare the likely final cost and the work left on your planning list. A package with a higher starting price may include lodging or services that another package leaves out." }
+      { question: "Does an all-inclusive wedding package include lodging?", answer: "Not always. Some Montana packages include two nights of lodging, others require a minimum stay, and some leave lodging out of the starting price. Ask for the room count, nights and lodging cost in writing." },
+      { question: "What do micro wedding packages usually include?", answer: "Planner-run micro wedding packages often include a coordinator, photographer, officiant, flowers and a small cake. Venue packages usually cover the site, setup and sometimes lodging and meals, with vendors added separately." },
+      { question: "Is there sales tax on a Montana wedding package?", answer: "Montana has no general sales tax, but lodging stays under 30 days carry a combined 8% lodging tax. Banquet and meeting space is not taxable lodging, so ask for rooms and event space as separate lines." }
     ],
-    related: ["montana-micro-wedding-planning-timeline", "whitefish-montana-micro-wedding", "small-wedding-venues-in-montana"]
+    related: ["questions-to-ask-a-wedding-venue", "montana-micro-wedding-cost", "montana-wedding-venues-with-lodging"]
   },
+
   {
     slug: "glacier-national-park-micro-wedding",
     eyebrow: "Glacier Wedding Guide",
@@ -151,7 +175,7 @@ export const guides: Guide[] = [
         heading: "Glacier National Park wedding locations and guest limits",
         paragraphs: [
           "The guest limit counts everyone, including the couple, the officiant, the photographer and children. Each site takes two permits a day, four at the amphitheaters, and the park may send a monitor for groups over 20.",
-          "Our pick for most small weddings is the Lake McDonald shoreline. Apgar and Lake McDonald Lodge Beach are open all year, hold 20 to 30 people, and sit on the side of the park closest to Whitefish. These are 14 of the 32 sites on the park's list, updated November 17, 2026."
+          "Our pick for most small weddings is the Lake McDonald shoreline, and our guide to a [Lake McDonald wedding](/guides/lake-mcdonald-wedding) covers all 12 sites there. Apgar and Lake McDonald Lodge Beach are open all year, hold 20 to 30 people, and sit on the side of the park closest to Whitefish. These are 14 of the 32 sites on the park's list, updated November 17, 2026."
         ],
         table: {
           headers: ["Area", "Location", "Max people", "When you can drive in"],
@@ -180,7 +204,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "In our view the park is at its best for 20 people or fewer. Most shoreline and picnic sites cap at 10 to 30, which fits a Glacier National Park elopement with a photographer, an officiant and parents.",
           "A bigger park wedding has few options. Only the amphitheaters hold more than 30, and most of them stop at 6 pm in June through August and 5 pm in September. Avalanche Amphitheater, at 100 people, has no evening limit on the park's list, but its parking is \"extremely limited.\"",
-          "If you are torn on the guest list, our [Montana elopement guide](/guides/montana-elopement) covers the smallest version of the day, and the [Montana marriage license guide](/guides/montana-marriage-license) covers the one office visit every couple makes."
+          "If you are torn on the guest list, our [Montana elopement guide](/guides/montana-elopement) covers the smallest version of the day."
         ],
         image: { src: "/images/guides/glacier-national-park-wedding-many-glacier-hotel-beach.jpg", alt: "Many Glacier Hotel beach on Swiftcurrent Lake, a small Glacier National Park elopement and wedding site" }
       },
@@ -406,75 +430,101 @@ export const guides: Guide[] = [
   },
   {
     slug: "montana-micro-wedding-planning-timeline",
-    eyebrow: "Planning Timeline",
-    title: "Montana Micro Wedding Planning Timeline",
-    seoTitle: "Plan a Montana Micro Wedding Without Missing the Decisions That Control the Trip | North Star Ranch",
-    description: "A practical month-by-month timeline for planning a Montana destination micro wedding, from choosing the venue to confirming guest travel.",
+    layout: "ul",
+    eyebrow: "Micro wedding planning",
+    title: "How to plan a micro wedding",
+    seoTitle: "How to Plan a Micro Wedding | Checklist and Timeline for a Montana Weekend | North Star Ranch",
+    description: "How to plan a micro wedding, step by step: guest count, budget, venue and lodging, license and vendors, with a month-by-month checklist for a Montana weekend.",
     hero: "/images/wedding-canopy.jpg",
-    heroAlt: "Wedding canopy at North Star Ranch in Montana",
+    heroAlt: "Wedding canopy set for a small ceremony at North Star Ranch in Montana",
     readTime: "7 minute read",
-    updated: "June 14, 2026",
-    quickAnswer: "Start a Montana destination micro wedding about nine to twelve months ahead when guests need travel and lodging. A shorter timeline can work, but book the venue, lodging, and any Glacier National Park permit needs first.",
+    updated: "December 9, 2026",
+    quickAnswer: "Plan a micro wedding in this order: guest count, budget, date, then the venue and the beds. Everything else, from flowers to the playlist, fits around those four. For a Montana destination weekend, start nine to twelve months out.",
     sections: [
       {
-        id: "timeline",
-        heading: "The Planning Timeline at a Glance",
+        id: "order",
+        heading: "The order to plan a micro wedding in",
+        paragraphs: [
+          "The guest count decides the venue, the food and the beds, so it comes first. A bride on [Reddit](https://www.reddit.com/r/weddingplanning/comments/1r4st5x/fyi_from_a_2024_bride_things_i_wish_someone_told/) put it in capitals, in a post with 1,193 upvotes: \"Guest count controls EVERYTHING.\""
+        ],
+        steps: [
+          "Write the guest list, then cut it until it fits one long table.",
+          "Set a total budget and a number per guest.",
+          "Pick a season and two or three dates.",
+          "Book the venue and the guest lodging together.",
+          "Book the photographer, the food and the officiant.",
+          "Send guests the travel details: airport, dates, where they sleep.",
+          "Plan the small details, then pick up the marriage license the day you land in Montana."
+        ]
+      },
+      {
+        id: "budget",
+        heading: "Set the micro wedding budget and guest list together",
+        paragraphs: [
+          "Budget per guest, not per item. The Knot's [Real Weddings Study](https://images.theknot.com/rules/2026/the-knot-real-weddings-study-data-read-out-2026.pdf) puts the 2025 average at $292 per guest, so 30 guests starts near $8,760 before travel.",
+          "We would decide the per-guest number first, then let it settle every argument about one more cousin."
+        ]
+      },
+      {
+        id: "checklist",
+        heading: "Micro wedding checklist, month by month",
+        paragraphs: [
+          "This small wedding checklist assumes a destination weekend with guests flying in. A local micro wedding can compress it into a few months, but we would never skip the save-the-date for guests who fly."
+        ],
         table: {
-          headers: ["When", "Main decisions"],
+          headers: ["When", "What to do"],
           rows: [
-            ["9 to 12 months", "Guest count, season, venue, lodging, rough budget"],
-            ["6 to 9 months", "Photographer, food, reception, ceremony plan, guest travel"],
-            ["3 to 6 months", "Invitations, attire, timeline, rentals, activities"],
-            ["1 to 3 months", "Final counts, license plan, vendor details, weather backup"],
-            ["Final week", "Arrival plan, contacts, payments, printed documents"]
+            ["12 to 9 months out", "Guest list, budget, date range; book the venue and lodging; apply for a Glacier permit the day your date opens"],
+            ["8 months out", "Send save-the-dates with the airport and the dates"],
+            ["7 to 5 months out", "Book the photographer, food and officiant; start the wedding website"],
+            ["4 to 3 months out", "Mail invitations; share the weekend schedule"],
+            ["1 month out", "RSVPs due; final head count for beds and food"],
+            ["The week of", "Send the timeline to every vendor; pick up the license the day you land"],
+            ["After the wedding", "Return the signed license to the clerk"]
           ]
         }
       },
       {
-        id: "first",
-        heading: "Book the Montana Wedding Venue and Lodging First",
+        id: "montana",
+        heading: "Small wedding planning in Montana, from license to weather",
         paragraphs: [
-          "Choose the guest count, season, venue, and lodging before building the smaller details. Those decisions control travel, food, rentals, and how much time guests can spend together. We compare [Montana wedding venues with lodging](/guides/montana-wedding-venues-with-lodging) by beds and price.",
-          "If Glacier National Park is part of the ceremony, review the current Special Use Permit process early. The park requires exact locations and times, and applications must arrive at least twenty business days before the requested date. We explain the park permit and ceremony sites for a [Glacier National Park wedding](/guides/glacier-national-park-micro-wedding)."
-        ],
-        bullets: [
-          "Decide whether the event is a wedding day or a wedding weekend.",
-          "Confirm where guests will sleep before sending invitations.",
-          "Ask the venue for current inclusions and outside-vendor rules.",
-          "Choose a bad-weather plan while comparing venues."
+          "Montana's license is easy: $53, no waiting period, valid for 180 days in any county. In Flathead County you apply online, then go to the clerk together on a business day to sign, so plan it for the day you land. Our [Montana marriage license guide](/guides/montana-marriage-license) has the details.",
+          "A ceremony in Glacier National Park needs a permit you can request a year ahead, and review can take months. Our [Glacier National Park wedding guide](/guides/glacier-national-park-micro-wedding) covers the steps.",
+          "Weather sets the season. The park notes that snow can reach lower elevations by mid-September, so a fall date needs an indoor backup."
         ]
       },
       {
-        id: "middle",
-        heading: "Use the Middle Months to Book Vendors and Protect the Guest Experience",
+        id: "how-long",
+        heading: "How long it takes to plan a micro wedding",
         paragraphs: [
-          "Destination guests need clear travel information sooner than local guests. Give them the airport, lodging plan, arrival window, transportation expectations, and any outdoor clothing needs.",
-          "Use this part of the wedding timeline to confirm the photographer, food, reception plan, ceremony details, and any outside vendors. Keep the day-of schedule loose enough for a small group because travel and mountain weather still create delays."
+          "A micro wedding needs less time than a big one. One couple on [Reddit](https://www.reddit.com/r/Weddingsunder10k/comments/1yf9dj0/newly_engaged_and_completely_overwhelmed_24k/) planned theirs \"in 4 months, with a budget of $15k.\"",
+          "Our view: four to six months is plenty for a local micro wedding. Give a destination weekend with lodging nine to twelve, because the beds and the flights book first."
         ]
       },
       {
-        id: "final",
-        heading: "Confirm the Real Logistics in the Final Month",
-        bullets: [
-          "Final guest count and sleeping arrangements",
-          "Marriage-license appointment and documents",
-          "Vendor arrival and property access",
-          "Ceremony and dinner timing",
-          "Weather backup and guest communication",
-          "Who answers questions on the wedding day"
-        ],
+        id: "mistakes",
+        heading: "What makes small wedding planning stressful",
         paragraphs: [
-          "[North Star Ranch](/#contact) gives destination couples a private Whitefish base with onsite lodging near the airport and Glacier National Park. Ask about availability early if keeping the group together is central to the plan, then map the days with a [wedding weekend itinerary](/guides/montana-micro-wedding-itinerary)."
+          "Most of the stress comes early, while the big pieces are still open. Lock the venue, the lodging and the date, and the rest becomes follow-ups and payments.",
+          "Hold the RSVP date firmly even at 30 guests. A late plus-one changes a bed count, not just a chair, and we would not let the guest list move after it."
+        ]
+      },
+      {
+        id: "north-star-ranch",
+        heading: "Planning a micro wedding with North Star Ranch",
+        paragraphs: [
+          "At North Star Ranch we quote the venue and the lodging together for your dates: the five-bedroom chalet, four cabins and the eight-room lodge on 40 private acres near Whitefish. You hire the photographer, the food and the officiant directly.",
+          "Our [Montana micro wedding weekend itinerary](/guides/montana-micro-wedding-itinerary) shows how the days fit together once it is booked.",
+          "See how a [Montana micro wedding](/) works here.",
+          "[Ask about your dates](/#contact) and we will tell you what the ranch can host."
         ]
       }
     ],
-    faqs: [
-      { question: "How long does it take to plan a micro wedding?", answer: "A local micro wedding can come together quickly. For a Montana destination wedding with guest travel and lodging, nine to twelve months gives the group more options." },
-      { question: "When should we book a Montana wedding venue?", answer: "Book after setting the guest count and season. If the venue also controls lodging, reserve it before asking guests to make travel plans." },
-      { question: "When should we apply for a Glacier National Park wedding permit?", answer: "Glacier National Park says the application packet and fee must arrive at least twenty business days before the requested date, but applying earlier gives more planning room." }
-    ],
-    related: ["all-inclusive-micro-wedding-packages-montana", "best-time-of-year-for-montana-micro-wedding", "glacier-national-park-micro-wedding"]
+    faqs: [],
+    related: ["montana-micro-wedding-itinerary", "montana-marriage-license", "what-is-a-micro-wedding"],
+    category: "planning"
   },
+
   {
     slug: "best-time-of-year-for-montana-micro-wedding",
     eyebrow: "Seasonal Planning",
@@ -1210,87 +1260,118 @@ export const guides: Guide[] = [
   },
   {
     slug: "montana-micro-wedding-itinerary",
+    layout: "ul",
     eyebrow: "Whitefish Local Guide",
-    title: "A Montana Micro Wedding Weekend Itinerary",
-    seoTitle: "A Montana Micro Wedding Weekend Itinerary Guests Will Not Rush Through | North Star Ranch",
-    description: "A three-day Montana micro wedding weekend itinerary near Whitefish, for summer or winter, with a Glacier National Park day trip that respects real drive times.",
+    title: "A Montana wedding weekend itinerary",
+    seoTitle: "Wedding Weekend Itinerary | A 3-Day Montana Micro Wedding Schedule | North Star Ranch",
+    description: "A wedding weekend itinerary for a Montana micro wedding: the welcome night, a wedding day timeline, the morning after, summer and winter versions, and a Glacier day trip.",
     hero: "/images/wedding-canopy.jpg",
-    heroAlt: "Wedding canopy at North Star Ranch in Montana",
+    heroAlt: "Wedding canopy at North Star Ranch in Montana, set for a micro wedding weekend",
     readTime: "7 minute read",
-    updated: "July 15, 2026",
+    updated: "December 9, 2026",
     social: "/social/guides.jpg",
     category: "local",
-    quickAnswer: "A three-day wedding weekend works best when guests arrive Friday, marry Saturday, and leave Sunday, all from one home base. It gives everyone real time together without racing between locations. The plans below fit a summer or a winter Whitefish micro wedding.",
+    quickAnswer: "A wedding weekend itinerary has three parts: a welcome night when guests arrive, the wedding day, and a slow morning before everyone flies home. For a Montana micro wedding near Whitefish, we would run it Friday to Sunday from one home base.",
     sections: [
       {
-        id: "one-base",
-        heading: "Why One Home Base Changes the Weekend",
+        id: "shape",
+        heading: "The three parts of a wedding weekend schedule",
         paragraphs: [
-          "Start with the people you want there, where they will stay, and how much time you want together. The rest of the plan follows from that.",
-          "A single base keeps the weekend from turning into a series of drives. It also helps guests who cannot hike or move quickly, since the ceremony, meals, and beds sit in one place.",
-          "Match the plan to your guest count. A two-person elopement needs less structure than a small reception dinner for 30, but both run smoother when the ceremony, dinner, and lodging share one property. Keep a weather backup plan, since mountain conditions change fast."
+          "Most wedding weekends follow the same shape: a welcome gathering, the rehearsal, the ceremony and reception, and a farewell breakfast. At a micro wedding the rehearsal folds into the welcome night, so three parts are enough.",
+          "If you can only host one extra event, make it the welcome night. A guest in a [thread on welcome parties vs brunches](https://www.reddit.com/r/weddingplanning/comments/1s1l9yt/welcome_party_vs_day_after_brunch/) put it simply: \"If I'm travelling in I'll make more of an effort for a welcome party than a farewell brunch.\""
         ]
       },
       {
         id: "summer",
-        heading: "A 3-Day Summer Wedding Weekend",
+        heading: "A 3-day summer wedding weekend in Montana",
         paragraphs: [
-          "This plan uses long summer days and easy access to trails, the lake, and town. Slot a [morning guest activity](/guides/things-to-do-in-whitefish-mt-wedding-guests) into Friday or the wedding morning, and book a [rehearsal dinner in Whitefish](/guides/rehearsal-dinner-whitefish-mt) or a caterer at the ranch."
+          "On June 19, 2027 the sun sets at 9:42 pm in Whitefish, so we would hold the ceremony at 6 pm and save the portraits for the last light after dinner."
         ],
         table: {
           headers: ["When", "Plan"],
           rows: [
-            ["Friday afternoon", "Guests arrive, check in, and settle at the ranch or a downtown hotel"],
-            ["Friday evening", "Casual welcome dinner or a brewery night in town"],
-            ["Saturday morning", "Optional trip: fly fishing, a lake paddle, or a lift ride at the resort"],
-            ["Saturday afternoon", "Ceremony at the ranch, then photos on the property"],
-            ["Saturday evening", "Dinner, toasts, and time around a fire"],
-            ["Sunday morning", "Group breakfast in town, then airport departures"]
+            ["Friday afternoon", "Guests land at Glacier Park International Airport and settle in"],
+            ["Friday, 6 pm", "Welcome dinner for everyone, early enough for guests still on East Coast time"],
+            ["Saturday morning", "Free time: a lake paddle, a short hike or a lift ride"],
+            ["Saturday, 6 pm", "Ceremony and family photos"],
+            ["Saturday, 7 pm", "Dinner and toasts"],
+            ["Saturday, 9 pm", "Portraits in the last light, then a fire after dark"],
+            ["Sunday morning", "Breakfast together, then airport departures"]
           ]
         }
       },
       {
-        id: "winter",
-        heading: "A 3-Day Winter Version",
+        id: "day-timeline",
+        heading: "A micro wedding day timeline, hour by hour",
         paragraphs: [
-          "A winter weekend trades trails for snow and more indoor time. Keep outdoor parts short and leave room for travel delays."
+          "Zola's sample micro wedding timeline starts the ceremony at 4:30 pm, moves to portraits at 6, the reception at 6:30, dinner at 7 and the exit at 10:30.",
+          "In a Montana summer we would push it later and chase the light. In fall and winter we would pull it earlier, as the next section shows."
+        ],
+        steps: [
+          "Two hours before: hair, dressing and a quiet hour with the photographer.",
+          "The ceremony itself: 20 to 30 minutes is plenty for a small group.",
+          "Right after: family photos while everyone is still together.",
+          "Golden hour: portraits for the two of you, which falls after dinner in a Montana summer.",
+          "Dinner: served within 45 minutes of the reception starting, so nobody gets hungry.",
+          "Toasts between courses, then the dance floor or the fire."
+        ]
+      },
+      {
+        id: "winter",
+        heading: "A 3-day winter wedding weekend",
+        paragraphs: [
+          "On December 18, 2027 the sun sets at 4:44 pm in Whitefish, so we would hold the ceremony by 2:30 pm and keep the outdoor part brief."
         ],
         table: {
           headers: ["When", "Plan"],
           rows: [
-            ["Friday afternoon", "Guests arrive early to beat winter road delays and settle in"],
-            ["Friday evening", "Warm welcome dinner at the ranch or a cozy restaurant in town"],
-            ["Saturday morning", "Optional skiing at the resort or a dog sled tour"],
-            ["Saturday afternoon", "Indoor or covered ceremony, then photos in the snow"],
-            ["Saturday evening", "Dinner and a slow night indoors"],
+            ["Friday afternoon", "Guests arrive early to beat winter road delays"],
+            ["Friday evening", "A warm welcome dinner indoors"],
+            ["Saturday morning", "Skiing at the resort or a dog sled tour for anyone who wants it"],
+            ["Saturday, 2:30 pm", "Indoor or covered ceremony, then photos in the snow"],
+            ["Saturday evening", "Dinner and a slow night by the fire"],
             ["Sunday morning", "Breakfast, then an unhurried departure"]
           ]
         }
       },
       {
         id: "glacier",
-        heading: "Adding a Glacier National Park Day Trip",
+        heading: "Adding a Glacier National Park day trip",
         paragraphs: [
-          "Many out-of-state guests assume Whitefish sits next to the park. It does not. The drive to West Glacier takes about an hour in summer traffic, so a park visit is a day trip, not a quick stop.",
-          "Plan the park for the day before or after the wedding, never the morning of. The ranch is less than 45 minutes from the park entrance, which still makes a real visit easy without rushing the group."
+          "Glacier is not next door to Whitefish, so treat it as a day trip, never the wedding morning. The ranch is under 45 minutes from the park entrance, and the airport sits about 30 miles west of the West Entrance.",
+          "Put the park on the day before or the day after. Check the park's entry rules for your dates before you send the schedule, since they change from year to year."
         ]
       },
       {
-        id: "fit",
-        heading: "Anchor the Weekend at the Ranch",
+        id: "activities",
+        heading: "Wedding weekend activities for guests",
         paragraphs: [
-          "The plan holds together when the base does. Onsite lodging means guests are not driving back to scattered hotels after every event.",
-          "[North Star Ranch](/#contact) gives a destination group that base near Whitefish and Glacier. Sort out [how guests get here and where they stay](/guides/getting-to-whitefish-montana-wedding), then compare seasons in the [best time of year guide](/guides/best-time-of-year-for-montana-micro-wedding)."
+          "Give guests a list, not a schedule. The top comment on a [Montana small wedding thread](https://www.reddit.com/r/weddingplanning/comments/1ydpej3/small_destination_wedding_activities_to_make_it/) said it well: \"You really don't have to run a whole summer camp for people.\"",
+          "Our list for a free morning is short: fly fishing, a paddle, the lift at the resort, or a slow coffee in town. The full menu is in our guide to [things to do in Whitefish for wedding guests](/guides/things-to-do-in-whitefish-mt-wedding-guests)."
+        ]
+      },
+      {
+        id: "schedule",
+        heading: "Sending the wedding weekend schedule to guests",
+        paragraphs: [
+          "Send one page with every event, its time and its address, and ask guests to RSVP to each event, not just the wedding. Remember that Montana runs on Mountain Time; a 6 pm dinner is 8 pm for a guest from New York.",
+          "The week of the wedding, send the same timeline to every vendor and to the family members who will keep it moving. Our guide to [getting to Whitefish for a wedding](/guides/getting-to-whitefish-montana-wedding) has the travel details to copy into it."
+        ]
+      },
+      {
+        id: "north-star-ranch",
+        heading: "Anchor the wedding weekend at North Star Ranch",
+        paragraphs: [
+          "At North Star Ranch the welcome dinner, the ceremony and the beds share 40 private acres near Whitefish, with a five-bedroom chalet, four cabins and the eight-room lodge.",
+          "See how a [Montana micro wedding](/) works here.",
+          "[Ask about your dates](/#contact) and we will tell you what the ranch can host."
         ]
       }
     ],
-    faqs: [
-      { question: "How many days should a micro wedding weekend be?", answer: "Three days is the common plan: guests arrive Friday, the wedding is Saturday, and everyone leaves Sunday. It gives a destination group real time together without adding another formal event." },
-      { question: "Can wedding guests visit Glacier National Park during the weekend?", answer: "Yes, but treat it as a full day trip. The drive from Whitefish to West Glacier takes about an hour in summer traffic, so plan the park for the day before or after the wedding, not the morning of." },
-      { question: "What should guests do the day before the wedding?", answer: "Keep it easy. A morning trip like fly fishing or a lift ride, followed by a welcome dinner or a brewery night in Whitefish, gives guests time together without a full schedule." }
-    ],
-    related: ["things-to-do-in-whitefish-mt-wedding-guests", "rehearsal-dinner-whitefish-mt", "getting-to-whitefish-montana-wedding"]
+    faqs: [],
+    related: ["things-to-do-in-whitefish-mt-wedding-guests", "getting-to-whitefish-montana-wedding", "montana-micro-wedding-planning-timeline"]
   },
+
   {
     slug: "whitefish-wedding-venues",
     eyebrow: "Whitefish Venue Guide",
@@ -2587,7 +2668,7 @@ export const guides: Guide[] = [
         heading: "Who Can Marry You in Montana",
         paragraphs: [
           "Montana law lets a judge, a justice of the peace, a mayor, an authorized notary public, a tribal judge or a religious officiant solemnize a marriage. The law does not list a witness rule for a ceremony. Our [elopement ideas](/guides/elopement-ideas) guide covers a ceremony with no officiant at all.",
-          "There is also a route with no ceremony, called a declaration of marriage. You both sign it in front of the clerk with at least two witnesses. The filing fee is $53.",
+          "There is also a route with no ceremony, called a declaration of marriage. You both sign it in front of the clerk with at least two witnesses. The filing fee is $53. Marrying with no officiant at all is a different route, covered in our guide to [self-solemnization in Montana](/guides/self-solemnization-montana).",
           "Planning to run away together? The [Montana elopement guide](/guides/montana-elopement) covers Glacier permits and where you can say your vows."
         ]
       },
@@ -2937,9 +3018,20 @@ export const guides: Guide[] = [
           "Price a private chef before a caterer. One bride planning her own wedding on [Reddit](https://www.reddit.com/r/Weddingsunder10k/comments/1u7m7i1/intimate_chicago_wedding_10k/) wrote that she \"would never guess a private chef would be more affordable than catering,\" so ask both for a quote."
         ],
         bullets: [
-          "**A playlist and one good speaker** in place of a DJ.",
           "**Ceremony flowers reused** on the dinner table.",
+          "**Dessert by the fire** after dark, when county fire rules allow."
+        ]
+      },
+      {
+        id: "guest-activities",
+        heading: "Wedding activities for guests at a small wedding",
+        paragraphs: [
+          "Our favorite guest activity at a micro wedding is the open toast: with a small group, everyone who wants to speak can. Plan a few easy activities around it and leave room to talk."
+        ],
+        bullets: [
           "**Lawn and table games** so guests mix without a schedule.",
+          "**A shared playlist** guests add to before the weekend, on one good speaker in place of a DJ.",
+          "**A morning outing** for anyone awake: a paddle, a short hike or coffee in town.",
           "**Gift bags for the kids** with puzzles and crayons, and a babysitter in a separate room during the vows."
         ]
       },
@@ -3175,6 +3267,170 @@ export const guides: Guide[] = [
     ],
     faqs: [],
     related: ["getting-to-whitefish-montana-wedding", "micro-wedding-ideas", "things-to-do-in-whitefish-mt-wedding-guests"],
+    category: "planning",
+    social: "/social/guides.jpg"
+  },
+  {
+    slug: "lake-mcdonald-wedding",
+    layout: "ul",
+    eyebrow: "Glacier wedding locations",
+    title: "Lake McDonald weddings in Glacier National Park",
+    seoTitle: "Lake McDonald Wedding | 12 Glacier Sites, Guest Limits and Timing | North Star Ranch",
+    description: "Plan a Lake McDonald wedding or elopement: the 12 Glacier National Park sites around the lake, their guest limits and seasons, timing, and where to celebrate after.",
+    hero: "/images/guides/lake-mcdonald-wedding-ryan-beach-glacier-national-park.jpg",
+    heroAlt: "Ryan Beach on Lake McDonald in Glacier National Park, where the beach, not the meadow, is a wedding site for up to 15 people",
+    readTime: "6 minute read",
+    updated: "December 9, 2026",
+    quickAnswer: "A Lake McDonald wedding is a Glacier National Park wedding on the park's biggest lake, so it needs the same $125 Special Use Permit. The park lists 12 sites in the Lake McDonald area, from Big Bend for 10 people to a 250-seat amphitheater, and many stay open all year.",
+    sections: [
+      {
+        id: "sites",
+        heading: "Lake McDonald wedding sites and guest limits",
+        paragraphs: [
+          "Every limit counts everyone: the two of you, the officiant, the photographer and children. These are the park's Lake McDonald area sites from its list updated November 17, 2026.",
+          "Our pick for a small wedding is Lake McDonald Lodge Beach: 30 people, open all year, with the lake in front of you. For an elopement closest to West Glacier, we would choose the Apgar shoreline."
+        ],
+        table: {
+          headers: ["Site", "Max people", "When you can drive in, and limits"],
+          rows: [
+            ["Apgar Picnic Area Shoreline", "20", "Year-round"],
+            ["Apgar Amphitheater", "250", "Year-round; not after 6 pm June to August or 5 pm in September"],
+            ["Fish Creek Picnic Area Shoreline", "30", "Late April to late December"],
+            ["Fish Creek Amphitheater", "200", "Mid May to early September; closed until mid May 2027"],
+            ["7-Mile Pullout (Sandy Point)", "20", "Year-round"],
+            ["10-Mile Pullout (Jackson Bay)", "20", "Year-round"],
+            ["Sprague Picnic Area Shoreline", "20", "Mid May to early October; closed until mid May 2027"],
+            ["Lake McDonald Lodge Beach", "30", "Year-round"],
+            ["Ryan Beach", "15", "Year-round; the beach only, not the meadow; no facilities"],
+            ["Avalanche Picnic Area Shoreline", "15", "Early May to mid October; very little parking"],
+            ["Avalanche Amphitheater", "100", "Early May to mid October; very little parking"],
+            ["Big Bend", "10", "Early July to mid October"]
+          ]
+        }
+      },
+      {
+        id: "size",
+        heading: "A Lake McDonald elopement or a wedding for 30",
+        paragraphs: [
+          "We think Lake McDonald is at its best for 20 people or fewer. Ryan Beach, the two pullouts and the Apgar shoreline fit an elopement with family, and Lake McDonald Lodge Beach and Fish Creek take up to 30.",
+          "One couple in a [Reddit AMA about marrying in Glacier](https://www.reddit.com/r/GlacierNationalPark/comments/1y9sgbn/ama_we_got_married_in_glacier_national_park/) wrote, \"We got married on Lake McDonald Lodge Beach in the afternoon in early September. We had 15 total people including our photographer.\" In our view that is the right size for this lake.",
+          "Past 30, only the amphitheaters work, and most stop at 6 pm in summer. Read the full permit steps in our [Glacier National Park wedding guide](/guides/glacier-national-park-micro-wedding)."
+        ]
+      },
+      {
+        id: "timing",
+        heading: "Timing a Lake McDonald ceremony",
+        paragraphs: [
+          "The permit gives you two hours to arrive, marry, take photos at the site and leave. June through September is peak season, parking cannot be reserved, and the site is never private.",
+          "Popular sites get crowded at golden hour. One visitor on [Reddit](https://www.reddit.com/r/GlacierNationalPark/comments/1wzfrbj/) counted \"4 simultaneous wedding parties\" at Big Bend at 6:34 pm on a September evening. We would book a weekday morning and carpool to two or three cars.",
+          "Photos are not limited to the window. The park lets you shoot anywhere open to the public before or after the ceremony, so save the long portraits for the drive back."
+        ]
+      },
+      {
+        id: "rules",
+        heading: "What you can bring to a Lake McDonald beach",
+        paragraphs: [
+          "Bring what you can carry: handheld flowers, one carpet up to 6 by 4 feet, chairs only for guests who need them, and a small speaker or up to two acoustic instruments. Arches, tables, catered food, tossed petals and drones stay home.",
+          "Picnic tables stay first come, first served, and leashed dogs may join you at picnic areas and amphitheaters but not on trails. We would leave the decor for the reception, where nothing is banned."
+        ]
+      },
+      {
+        id: "after",
+        heading: "Where to celebrate after a Lake McDonald wedding",
+        paragraphs: [
+          "The reception happens outside the park, so pick that place first. A couple whose Glacier micro wedding for about 17 family members drew 1,105 upvotes on [Reddit](https://www.reddit.com/r/Weddingsunder10k/comments/1w9g1dw/) wanted \"a place where we were all together under one roof.\"",
+          "We agree. Ceremony at the lake in the morning, then the whole group back at one property for dinner, beats scattering across three hotels. Our [Montana marriage license guide](/guides/montana-marriage-license) covers the one errand before the drive."
+        ]
+      },
+      {
+        id: "north-star-ranch",
+        heading: "North Star Ranch, under 45 minutes from Lake McDonald's side of the park",
+        paragraphs: [
+          "North Star Ranch sits near Whitefish, under 45 minutes from the Glacier National Park entrance on the same west side as Lake McDonald. Guests sleep in the five-bedroom chalet, four cabins and the eight-room lodge, and dinner happens in the Great Room.",
+          "Eloping instead? Our [elopement ideas](/guides/elopement-ideas) cover the rest of the day.",
+          "See how a [Montana micro wedding](/) works here.",
+          "[Ask about your dates](/#contact) and we will tell you what the ranch can host."
+        ]
+      }
+    ],
+    faqs: [],
+    related: ["glacier-national-park-micro-wedding", "montana-elopement", "elopement-ideas"],
+    category: "planning",
+    social: "/social/guides.jpg"
+  },
+  {
+    slug: "self-solemnization-montana",
+    layout: "ul",
+    eyebrow: "Montana marriage law",
+    title: "Self-solemnization in Montana",
+    seoTitle: "Self-Solemnization in Montana | Marry Without an Officiant, Step by Step | North Star Ranch",
+    description: "Yes, Montana lets a couple marry with no officiant. What the law says, how it differs from a declaration of marriage, the steps at the clerk, and what to ask.",
+    hero: "/images/guides/self-solemnization-montana-lake-mcdonald-lodge-beach.jpg",
+    heroAlt: "Lake McDonald Lodge Beach in Glacier National Park, a small site where a couple can self-solemnize with a park permit",
+    readTime: "5 minute read",
+    updated: "December 9, 2026",
+    quickAnswer: "Yes. Montana lets a couple marry with no officiant. You still need a Montana marriage license, and after the ceremony one of you completes the certificate and returns it to the clerk.",
+    sections: [
+      {
+        id: "law",
+        heading: "What Montana law says about marrying yourselves",
+        paragraphs: [
+          "The rule sits in one sentence of [Montana Code 40-1-301](https://mca.legmt.gov/bills/mca/title_0400/chapter_0010/part_0030/section_0010/0400-0010-0030-0010.html): when \"no individual acting alone solemnized the marriage, a party to the marriage shall complete the marriage certificate form and forward it to the clerk of the district court.\"",
+          "In plain words, the two of you can marry each other, with friends watching or with nobody at all. We think it is the most personal ceremony there is."
+        ]
+      },
+      {
+        id: "declaration",
+        heading: "Self-solemnization vs a declaration of marriage",
+        paragraphs: [
+          "These are two different routes, and couples mix them up. A declaration of marriage is a written statement signed before the clerk with two witnesses, and the state courts' forms page treats it as a record for couples already married by common law.",
+          "Montana's Attorney General drew the same line in a [1977 opinion](https://courts.mt.gov/external/ag-opinions/37/12.pdf): \"the declaration section is not merely a means of self-solemnization.\" If you want a ceremony of your own, you want a license, not a declaration."
+        ]
+      },
+      {
+        id: "steps",
+        heading: "How to self-solemnize in Montana, step by step",
+        paragraphs: [
+          "The paperwork is the same as any Montana wedding until the ceremony. These steps follow the Flathead County Clerk of District Court in Kalispell, the office for weddings near Whitefish and Glacier."
+        ],
+        steps: [
+          "Fill out the marriage application online, then go to the clerk's office together to sign it.",
+          "Pay the $53 license fee in person; Flathead County adds $2.31 for a card.",
+          "Hold the ceremony any time in the next 180 days, anywhere in Montana you may legally marry.",
+          "Complete the marriage certificate yourselves, as the law allows when no officiant solemnized the marriage.",
+          "Return the signed certificate to the clerk. Gallatin County asks for it within 30 days, and we would treat that as the deadline everywhere.",
+          "Order certified copies once the clerk registers the marriage, for a name change or anything official."
+        ]
+      },
+      {
+        id: "clerks",
+        heading: "What Montana county clerks say about it",
+        paragraphs: [
+          "The county pages are quieter than the law. Flathead, Missoula and Gallatin describe officiant ceremonies and declarations, and none of them mentions couples who marry themselves; Gallatin's steps even begin \"Find a qualified officiant to perform your ceremony.\"",
+          "Our advice: say it out loud at the counter. Tell the clerk you plan to solemnize the marriage yourselves and ask how they want the certificate filled in, so it comes back right the first time."
+        ]
+      },
+      {
+        id: "questions",
+        heading: "Witnesses, proxies and a park ceremony",
+        paragraphs: [
+          "Montana's ceremony law lists no witness rule, so a self-solemnized wedding with no guests is allowed. Ask the clerk whether your certificate form has witness lines, and bring two friends if it does.",
+          "Proxy marriage is a separate route, and it is only open when one of you is on active military duty or a Montana resident. A ceremony in Glacier National Park still needs the park's Special Use Permit, even for two people, which our [Glacier National Park wedding guide](/guides/glacier-national-park-micro-wedding) covers."
+        ]
+      },
+      {
+        id: "north-star-ranch",
+        heading: "Marrying yourselves at North Star Ranch near Glacier",
+        paragraphs: [
+          "On private land, like a ranch, you need the Montana license and the owner's yes, and no park permit. North Star Ranch is 40 private acres near Whitefish, with a honeymoon suite cabin and meadows and woods bordered by Flathead National Forest, under 45 minutes from the park entrance.",
+          "Our [Montana marriage license guide](/guides/montana-marriage-license) covers the clerk's office, and our [elopement ideas](/guides/elopement-ideas) cover the rest of the day.",
+          "See how a [Montana micro wedding](/) works here.",
+          "[Ask about your dates](/#contact) and we will tell you what the ranch can host."
+        ]
+      }
+    ],
+    faqs: [],
+    related: ["montana-marriage-license", "elopement-ideas", "montana-elopement"],
     category: "planning",
     social: "/social/guides.jpg"
   }

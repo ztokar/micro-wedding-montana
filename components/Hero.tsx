@@ -35,7 +35,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.5 }}
             className="text-sm md:text-base tracking-[0.3em] uppercase mb-6 font-body text-cream/90"
           >
-            Private Whitefish Ranch Near Glacier National Park
+            Private Montana Micro Wedding Ranch Near Glacier
           </motion.p>
 
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-light mb-8 leading-tight">
@@ -49,7 +49,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.8 }}
             className="text-lg md:text-2xl font-light mb-12 max-w-3xl mx-auto leading-relaxed text-cream/95"
           >
-            A private 40-acre Whitefish retreat with onsite lodging,
+            North Star Ranch is a private 40-acre micro wedding venue in Whitefish, Montana, with onsite lodging,
             eight miles from town and less than forty-five minutes from Glacier National Park.
           </motion.p>
 

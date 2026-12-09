@@ -80,7 +80,7 @@ export default function Contact() {
               <ul className="space-y-3 text-sage-200">
                 <li>• 40 acres of pristine wilderness</li>
                 <li>• 25 minutes from Glacier Park Airport</li>
-                <li>• 45 minutes to Glacier National Park</li>
+                <li>• Under 45 minutes to Glacier National Park</li>
                 <li>• Chalet, cabins, and eight-room lodge onsite</li>
               </ul>
             </div>

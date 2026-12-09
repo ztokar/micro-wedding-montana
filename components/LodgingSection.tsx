@@ -7,16 +7,16 @@ export default function LodgingSection() {
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sage-700">Stay Together</p>
           <h2 className="mt-5 text-4xl font-light leading-tight md:text-5xl lg:text-6xl">
-            A Montana Wedding Venue
-            <span className="mt-2 block italic font-normal text-sage-700">With Lodging Onsite</span>
+            A Wedding Venue With Cabins
+            <span className="mt-2 block italic font-normal text-sage-700">and a Lodge Onsite</span>
           </h2>
         </div>
         <div className="space-y-5 text-lg leading-8 text-earth-800">
           <p>
-            Most Montana wedding venues send guests back to hotels across town at the end of the night. North Star Ranch keeps the group in one place. The private 40-acre property has onsite lodging across a five-bedroom chalet, four cabins, and an eight-room lodge.
+            At North Star Ranch the group stays in one place after the last toast. Our 40 acres hold a five-bedroom chalet with five full baths, four cabins with kitchenettes and 450-square-foot decks, and an eight-room lodge where every room has its own bath.
           </p>
           <p>
-            For a destination micro wedding, lodging is a venue feature, not an afterthought. Onsite rooms cut driving, make group meals easier, and give the weekend more time without adding another formal event.
+            In our view, a cabin makes a great guest room at a Montana wedding: a door to close, a kitchenette for the morning after, and a deck for the first coffee.
           </p>
           <p>
             Compare the choice in the{' '}

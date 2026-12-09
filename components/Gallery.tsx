@@ -69,11 +69,11 @@ export default function Gallery() {
             Gallery
           </p>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-light mb-6 leading-tight">
-            Moments That
-            <span className="block italic font-normal mt-2 text-sage-700">Take Your Breath Away</span>
+            A Small Wedding in Montana
+            <span className="block italic font-normal mt-2 text-sage-700">Close to the Mountains</span>
           </h2>
           <p className="text-lg text-earth-700 leading-relaxed">
-            Every image tells a story of love unfolding against Montana's majestic backdrop.
+            A small wedding in Montana needs little decoration. The mountains, a meadow and one long table do most of the work.
           </p>
         </motion.div>
 

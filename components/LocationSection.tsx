@@ -33,17 +33,14 @@ export default function LocationSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-light mb-8 leading-tight">
-            A Private Whitefish Wedding Venue
+            A Montana Destination Wedding
             <span className="block italic font-normal mt-2 text-sage-700">
-              Near Glacier National Park
+              Near Whitefish and Glacier
             </span>
           </h2>
 
           <p className="text-lg md:text-xl text-earth-800 leading-relaxed max-w-4xl mx-auto mb-12">
-            Located just 8 miles from downtown Whitefish and 25 minutes from Glacier Park International Airport,
-            our <strong>Montana micro wedding venue</strong> gives destination couples a private gathering base.
-            Glacier National Park is less than 45 minutes away, so couples can include a park visit or approved
-            experience without asking guests to stay far from the wedding venue.
+            We are 8 miles from downtown Whitefish and 25 minutes from Glacier Park International Airport, so our <strong>Montana micro wedding venue</strong> is the easy part of a destination wedding trip. Glacier National Park is less than 45 minutes away, close enough for a morning in the park and dinner back at the ranch.
           </p>
         </motion.div>
 
@@ -78,7 +75,7 @@ export default function LocationSection() {
           >
             <Mountain className="w-12 h-12 mx-auto mb-4 text-sage-600" />
             <h3 className="text-2xl font-light mb-3">Glacier National Park</h3>
-            <p className="text-earth-700 text-lg">45 minutes away</p>
+            <p className="text-earth-700 text-lg">Under 45 minutes away</p>
           </motion.div>
         </div>
 

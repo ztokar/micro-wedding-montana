@@ -49,19 +49,15 @@ export default function Vision() {
           >
             <p className="text-sm tracking-[0.3em] uppercase text-sage-600 font-body">The Setting</p>
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-light leading-tight">
-              A Private Montana Wedding Venue
+              An Intimate Wedding in Montana
               <span className="block italic font-normal mt-2 text-sage-700">With Room to Stay Together</span>
             </h2>
             <div className="space-y-4 text-earth-800 leading-relaxed text-lg">
               <p>
-                North Star Ranch sits on 40 private acres near Whitefish. Meadows and wooded areas give a
-                small wedding group space to gather without depending on a hotel ballroom or public park for
-                every part of the day.
+                North Star Ranch sits on 40 private acres near Whitefish, among meadows and woods bordered by Flathead National Forest. An intimate wedding here does not depend on a hotel ballroom or a public park.
               </p>
               <p>
-                Onsite lodging changes the shape of a destination wedding. Guests can arrive, settle in,
-                share meals, and spend time together without treating every part of the celebration as a
-                separate trip.
+                In our view, onsite lodging is what makes a wedding intimate. Guests settle in, share meals and talk for days, instead of meeting for one evening and driving back to town.
               </p>
               <p className="font-medium text-sage-700">A private gathering place near Whitefish, the airport, and Glacier.</p>
             </div>
@@ -78,19 +74,15 @@ export default function Vision() {
           >
             <p className="text-sm tracking-[0.3em] uppercase text-sage-600 font-body">The Guest Experience</p>
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-light leading-tight">
-              Plan the Wedding Day
+              Plan a Destination Micro Wedding
               <span className="block italic font-normal mt-2 text-sage-700">Around One Home Base</span>
             </h2>
             <div className="space-y-4 text-earth-800 leading-relaxed text-lg">
               <p>
-                A Montana micro wedding can feel like a shared trip instead of a shortened traditional
-                wedding. Start with the people you want there, where they will stay, and how much time you
-                want to spend together.
+                Start a destination micro wedding with three questions: who comes, where they sleep, and how many days you want together. We would answer the second one first.
               </p>
               <p>
-                A private wedding venue with lodging makes the ceremony, reception meal, and guest time easier
-                to connect. Glacier National Park and Whitefish can stay part of the plan without making the
-                whole group move between locations all day.
+                With the ceremony, the dinner and the beds on one property, Glacier National Park and downtown Whitefish become day trips for the group, not a schedule of shuttles.
               </p>
               <p className="italic text-sage-700">Keep the guest list close and give the wedding weekend room to breathe.</p>
             </div>

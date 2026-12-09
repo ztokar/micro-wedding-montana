@@ -38,11 +38,7 @@ export default function IntroSection() {
           </h2>
 
           <p className="text-lg md:text-xl text-earth-800 leading-relaxed mb-12">
-            North Star Ranch gives destination couples a private Montana micro wedding venue where the
-            celebration and guest stay can share one home base. The 40-acre Whitefish retreat has onsite
-            lodging across a five-bedroom chalet, four cabins, and an eight-room lodge, with downtown
-            Whitefish, Glacier Park International Airport, and Glacier National Park all within practical reach.
-            Couples can ask about current wedding options and build the trip around more time together.
+            North Star Ranch is a private micro wedding venue near Whitefish, Montana, where your guests sleep on the same 40 acres as the celebration. We have a five-bedroom chalet, four cabins and an eight-room lodge, 25 minutes from Glacier Park International Airport and under 45 minutes from Glacier National Park. We think a micro wedding should feel like a few days together, not a few hours.
           </p>
 
           <motion.div
