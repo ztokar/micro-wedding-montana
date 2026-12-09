@@ -12,7 +12,8 @@ import type { Guide } from "@/lib/guides";
 function richItem(text: string, key: string): ReactNode[] {
   const m = text.match(/^\*\*([^*]+)\*\*\s*(.*)$/);
   if (!m) return renderRichText(text, key);
-  return [<strong key={`${key}-b`}>{m[1]}</strong>, " ", ...renderRichText(m[2], key)];
+  const sep = /^[,.;:]/.test(m[2]) ? "" : " ";
+  return [<strong key={`${key}-b`}>{m[1]}</strong>, sep, ...renderRichText(m[2], key)];
 }
 
 export default function UlGuideLayout({ guide }: { guide: Guide }) {
