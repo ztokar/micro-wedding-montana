@@ -17,7 +17,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://microweddingmontana.com"),
-  title: "Plan a Montana Micro Wedding at a Private Whitefish Ranch | North Star Ranch",
+  title: "Montana Micro Wedding Venue | Private Whitefish Ranch With Cabins and a Lodge | North Star Ranch",
   description: "Plan a private Montana micro wedding at North Star Ranch, a 40-acre Whitefish retreat with onsite lodging near Glacier National Park.",
   keywords: "montana micro wedding, micro wedding montana, small wedding venue montana, whitefish wedding venue, glacier national park micro wedding",
   alternates: {
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     google: "z2pEGNK_5W9MghXfleYgslkSEWsWppx4VdN56OdD5jc",
   },
   openGraph: {
-    title: "Plan a Montana Micro Wedding at a Private Whitefish Ranch",
+    title: "Montana Micro Wedding Venue | Private Whitefish Ranch With Cabins and a Lodge",
     description: "A private 40-acre Whitefish retreat with onsite lodging near Glacier National Park.",
     type: "website",
     url: "https://microweddingmontana.com",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Plan a Montana Micro Wedding at a Private Whitefish Ranch",
+    title: "Montana Micro Wedding Venue | Private Whitefish Ranch With Cabins and a Lodge",
     description: "A private 40-acre Whitefish retreat with onsite lodging near Glacier National Park.",
     images: ["/social/home.jpg"]
   },
