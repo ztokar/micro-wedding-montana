@@ -112,3 +112,48 @@ h1, h2, h3, h4, h5, h6 {
 .animate-delay-500 {
   animation-delay: 500ms;
 }
+
+/* Unfair Links article layout (house style section 6, set 2026-12-02) in the site's own colors and fonts.
+   Used by components/UlGuideLayout.tsx for guides with layout: "ul". Reading numbers from the starter CSS. */
+.ul-article{--ul-ink:#333832;--ul-ink-soft:#4a4f47;--ul-link:#7e5c46;--ul-accent:#c97c5d;--ul-card:#333832;--ul-card-ink:#faf7f2;--ul-card-soft:#d3d8cf;--ul-line:#e0d6c5;
+  max-width:660px;margin:0 auto;padding:clamp(24px,4vw,48px) max(16px,4vw) clamp(56px,8vw,96px);box-sizing:content-box;color:var(--ul-ink-soft);font-size:18px;line-height:1.65}
+.ul-back{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:14px;font-weight:500;color:var(--ul-link);text-decoration:none}
+.ul-back:hover{text-decoration:underline;text-underline-offset:3px}
+.ul-back:focus-visible,.ul-prose a:focus-visible{outline:2px solid var(--ul-link);outline-offset:3px;border-radius:2px}
+.ul-article h1{font-family:var(--font-display);font-weight:600;font-size:clamp(38px,6.4vw,56px);line-height:1.04;letter-spacing:-.01em;color:var(--ul-ink);margin:4px 0 28px;text-wrap:balance}
+.ul-cover{display:grid;grid-template-columns:1fr 1fr;background:var(--ul-card);margin:0 0 36px;border-radius:6px;overflow:hidden}
+.ul-cover-t{padding:28px 24px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.ul-cover-t .r{display:block;width:34px;height:3px;background:var(--ul-accent)}
+.ul-cover-t p{margin:0}
+.ul-cover-t .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ul-card-soft);line-height:1.4}
+.ul-cover-t .ct{font-family:var(--font-display);font-weight:600;font-size:clamp(23px,3.6vw,30px);line-height:1.1;color:var(--ul-card-ink);text-wrap:balance}
+.ul-cover-t .b{font-size:12px;color:var(--ul-card-soft);line-height:1.4}
+.ul-cover img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;object-position:center 40%;margin:0}
+.ul-prose>*+*{margin-top:18px}
+.ul-sec>*+*{margin-top:18px}
+.ul-prose :is(p,ul,ol,li){font-size:18px;line-height:1.65;color:var(--ul-ink-soft)}
+.ul-prose h2{font-family:var(--font-display);font-weight:600;font-size:clamp(27px,3.8vw,32px);line-height:1.12;color:var(--ul-ink);margin:50px 0 0;text-wrap:balance}
+.ul-prose h2+*{margin-top:14px}
+.ul-prose ul{list-style:disc;padding-left:22px}
+.ul-prose ol{list-style:decimal;padding-left:24px}
+.ul-prose li+li{margin-top:8px}
+.ul-prose li::marker{color:var(--ul-link)}
+.ul-prose strong{color:var(--ul-ink);font-weight:600}
+.ul-prose a{color:var(--ul-link);font-weight:500;text-decoration:underline;text-decoration-color:var(--ul-accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.ul-prose a:hover{text-decoration-color:var(--ul-link)}
+.ul-call{margin-top:44px!important;padding-top:20px;border-top:1px solid var(--ul-line)}
+.ul-tw{overflow-x:auto}
+.ul-table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px;line-height:1.5}
+.ul-table :is(th,td){text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--ul-line)}
+.ul-table th{color:var(--ul-ink);font-weight:600}
+.ul-table td:first-child{color:var(--ul-ink);font-weight:500}
+@media (max-width:560px){
+  .ul-cover{grid-template-columns:1fr}.ul-cover img{aspect-ratio:16/10}
+  .ul-tw{overflow:visible}.ul-table{min-width:0}
+  .ul-table :is(tbody,tr,td,th){display:block;width:100%;box-sizing:border-box}
+  .ul-table tr.h{display:none}
+  .ul-table tr{padding:12px 0;border-bottom:1px solid var(--ul-line)}
+  .ul-table td{border:0;padding:3px 0}
+  .ul-table td[data-l]::before{content:attr(data-l);display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ul-ink-soft);font-weight:500}
+  .ul-table td:first-child{font-size:17px;font-weight:600;padding-bottom:6px}
+}

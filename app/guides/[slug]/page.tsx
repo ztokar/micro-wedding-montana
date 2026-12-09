@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import GuideLayout from "@/components/GuideLayout";
+import UlGuideLayout from "@/components/UlGuideLayout";
 import { guideMap, guides } from "@/lib/guides";
 
 export function generateStaticParams() {
@@ -64,7 +65,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   };
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-    <GuideLayout guide={guide} />
+    {guide.faqs.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
+    {guide.layout === "ul" ? <UlGuideLayout guide={guide} /> : <GuideLayout guide={guide} />}
   </>;
 }

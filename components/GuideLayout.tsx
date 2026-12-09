@@ -9,7 +9,7 @@ const linkClass = "font-medium text-sage-800 underline decoration-sage-400 under
 
 // Parses inline [label](href) markdown links. Internal hrefs (start with / or #)
 // render as Next Link; external http(s) hrefs render as nofollow noopener anchors.
-function renderRichText(text: string, keyPrefix: string) {
+export function renderRichText(text: string, keyPrefix: string) {
   const regex = /\[([^\]]+)\]\(([^)]+)\)/g;
   const nodes: ReactNode[] = [];
   let lastIndex = 0;
