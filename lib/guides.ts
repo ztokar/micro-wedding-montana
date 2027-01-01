@@ -588,7 +588,7 @@ export const guides: Guide[] = [
       { question: "Can you have a winter micro wedding in Montana?", answer: "Yes. Choose a venue and lodging plan that can handle snow, cold, and travel delays, then keep outdoor portions short and flexible." },
       { question: "When is Going-to-the-Sun Road open?", answer: "Opening and closing dates change with snow, weather, construction, and road conditions. Check Glacier National Park's current conditions rather than planning around a fixed date." }
     ],
-    related: ["glacier-national-park-micro-wedding", "montana-micro-wedding-planning-timeline", "whitefish-montana-micro-wedding"]
+    related: ["glacier-national-park-micro-wedding", "outdoor-wedding-rain-plan", "montana-micro-wedding-planning-timeline"]
   },
   {
     slug: "things-to-do-in-whitefish-mt-wedding-guests",
@@ -989,8 +989,8 @@ export const guides: Guide[] = [
     slug: "whitefish-montana-wedding-photographers-videographers",
     eyebrow: "Whitefish Photo and Film Guide",
     title: "Whitefish, Montana Wedding Photographers and Videographers",
-    seoTitle: "Whitefish, Montana Wedding Photographers and Videographers: How to Choose | North Star Ranch",
-    description: "Decide between one combined photo-and-film team and separate specialists, then compare four verified Whitefish and Montana options.",
+    seoTitle: "Whitefish Wedding Videographers and Photographers | Four Local Teams Compared | North Star Ranch",
+    description: "Compare four verified wedding videography and photography teams near Whitefish, Montana, and decide between one photo-and-film team and two specialists.",
     hero: "/images/whitefish-wedding-photo-video.jpg",
     heroAlt: "Wedding photography and film cameras prepared for a Montana ranch ceremony",
     readTime: "6 minute read",
@@ -1159,7 +1159,7 @@ export const guides: Guide[] = [
       { question: "How much is a marriage license in Montana?", answer: "A Montana marriage license is $53 as of summer 2026. There is no waiting period, and the license is valid for 180 days from the date it is issued." },
       { question: "How much is a wedding permit in Glacier National Park?", answer: "Glacier National Park charges a $125 non-refundable application fee for a wedding Special Use Permit, and the application must arrive at least 20 business days before the date." }
     ],
-    related: ["all-inclusive-micro-wedding-packages-montana", "small-wedding-venues-in-montana", "whitefish-montana-wedding-vendors"]
+    related: ["all-inclusive-micro-wedding-packages-montana", "small-wedding-venues-in-montana", "how-much-does-a-small-wedding-cost"]
   },
   {
     slug: "getting-to-whitefish-montana-wedding",
@@ -1256,7 +1256,7 @@ export const guides: Guide[] = [
       { question: "Can you take a train to Whitefish, Montana?", answer: "Yes. The Amtrak Empire Builder runs between Chicago and Seattle or Portland and stops at the depot in downtown Whitefish, so guests can arrive by train and walk to a downtown hotel." },
       { question: "Where do wedding guests stay in Whitefish?", answer: "Some stay onsite at the ranch, which has a chalet, four cabins, and an eight-room lodge. Others take a downtown Whitefish hotel about eight miles away, such as The Firebrand Hotel or Grouse Mountain Lodge." }
     ],
-    related: ["montana-micro-wedding-itinerary", "things-to-do-in-whitefish-mt-wedding-guests", "whitefish-montana-micro-wedding"]
+    related: ["montana-micro-wedding-itinerary", "who-pays-for-a-destination-wedding", "whitefish-montana-micro-wedding"]
   },
   {
     slug: "montana-micro-wedding-itinerary",
@@ -1369,7 +1369,7 @@ export const guides: Guide[] = [
       }
     ],
     faqs: [],
-    related: ["things-to-do-in-whitefish-mt-wedding-guests", "getting-to-whitefish-montana-wedding", "montana-micro-wedding-planning-timeline"]
+    related: ["things-to-do-in-whitefish-mt-wedding-guests", "getting-to-whitefish-montana-wedding", "outdoor-wedding-rain-plan"]
   },
 
   {
@@ -1900,7 +1900,7 @@ export const guides: Guide[] = [
       { question: "Is a micro wedding cheaper than an elopement?", answer: "No. An elopement is usually cheaper because there is no guest meal or reception space. A micro wedding is usually far cheaper than a full wedding: The Knot reports $17,100 on average for 1 to 50 guests, against $34,200 for all weddings." },
       { question: "Can you elope with family?", answer: "Yes. Many couples bring parents or a few friends and still call it an elopement. In Glacier National Park, every person counts toward the site's guest limit." }
     ],
-    related: ["montana-elopement", "montana-micro-wedding-cost", "glacier-national-park-micro-wedding"],
+    related: ["glacier-national-park-micro-wedding", "montana-elopement", "how-to-tell-family-about-a-small-wedding"],
     sources: [
       { label: "The Knot: What is a micro wedding (Lauren Miller quote, definitions)", url: "https://theknot.com/content/what-is-a-microwedding" },
       { label: "The Knot: Average wedding cost, 2026 Real Weddings Study", url: "https://www.theknot.com/content/average-wedding-cost" },
@@ -2125,7 +2125,7 @@ export const guides: Guide[] = [
       { question: "Are fire pits allowed at Montana weddings?", answer: "It depends on the venue and the county's fire rules that week. Flathead County has banned campfires on private land under past restrictions, so ask the venue for its plan and check the county status before your date." },
       { question: "Do we need wedding liability insurance?", answer: "Some venues require it from the couple or from each vendor. Ask on the first call so you can buy it before the deadline." }
     ],
-    related: ["montana-wedding-venue-cost", "small-wedding-venues-in-montana", "whitefish-wedding-venues"],
+    related: ["small-wedding-venues-in-montana", "whitefish-wedding-venues", "wedding-insurance-montana"],
     sources: [
       { label: "Montana Department of Revenue: Event Venues fact sheet", url: "https://revenue.mt.gov/card/alcoholic-beverages/facts/event-venues" },
       { label: "Montana Department of Revenue: Catering Endorsement fact sheet (PDF)", url: "https://revenue.mt.gov/files/ABCD/Alcoholic-Beverage-Control-Publications/Fact-Sheets/Catering-Endorsement.pdf" },
@@ -2277,7 +2277,7 @@ export const guides: Guide[] = [
       { question: "What does Copper Rose Ranch cost for a wedding?", answer: "Copper Rose Ranch in Paradise Valley near Livingston does not print a wedding price on its own website. Contact the ranch for a quote for your date." },
       { question: "Why don't more venues post their prices?", answer: "We cannot say why for each venue. Many quote by date, season and guest count instead, so send those three details to get a real number." }
     ],
-    related: ["montana-micro-wedding-cost", "questions-to-ask-a-wedding-venue", "montana-wedding-venues-with-lodging"],
+    related: ["montana-wedding-venues-with-lodging", "how-much-does-a-small-wedding-cost", "questions-to-ask-a-wedding-venue"],
     sources: [
       { label: "Diamond B Weddings: Rates", url: "https://www.diamondbweddings.com/rates" },
       { label: "Legacy Ranch: Wedding pricing", url: "https://www.legacyranchmt.com/wedding-pricing" },
@@ -2894,7 +2894,7 @@ export const guides: Guide[] = [
       }
     ],
     faqs: [],
-    related: ["montana-wedding-venues-with-lodging", "questions-to-ask-a-wedding-venue", "getting-to-whitefish-montana-wedding"],
+    related: ["montana-wedding-venues-with-lodging", "questions-to-ask-a-wedding-venue", "wedding-insurance-montana"],
     category: "planning",
     social: "/social/guides.jpg"
   },
@@ -2981,7 +2981,7 @@ export const guides: Guide[] = [
       }
     ],
     faqs: [],
-    related: ["elopement-vs-micro-wedding", "montana-micro-wedding-itinerary", "montana-micro-wedding-cost"],
+    related: ["elopement-vs-micro-wedding", "how-to-tell-family-about-a-small-wedding", "montana-micro-wedding-cost"],
     category: "planning",
     social: "/social/guides.jpg"
   },
@@ -3267,7 +3267,7 @@ export const guides: Guide[] = [
       }
     ],
     faqs: [],
-    related: ["getting-to-whitefish-montana-wedding", "micro-wedding-ideas", "things-to-do-in-whitefish-mt-wedding-guests"],
+    related: ["getting-to-whitefish-montana-wedding", "who-pays-for-a-destination-wedding", "things-to-do-in-whitefish-mt-wedding-guests"],
     category: "planning",
     social: "/social/guides.jpg"
   },
@@ -3432,6 +3432,515 @@ export const guides: Guide[] = [
     ],
     faqs: [],
     related: ["wedding-venues-near-glacier-national-park", "montana-marriage-license", "montana-elopement"],
+    category: "planning",
+    social: "/social/guides.jpg"
+  },
+  {
+    slug: "who-pays-for-a-destination-wedding",
+    layout: "ul",
+    eyebrow: "Guest rooms and travel",
+    title: "Who pays for a destination wedding?",
+    seoTitle: "Who Pays for a Destination Wedding? | Rooms, Travel and What Hosts Cover | North Star Ranch",
+    description: "The couple pays for the wedding, and guests pay for their own travel and rooms. See what changes when the venue has lodging, and three ways to handle rooms.",
+    hero: "/images/north-star-ranch-cabin-living.jpg",
+    heroAlt: "Living room of a guest cabin at North Star Ranch, where wedding guests stay on the property",
+    readTime: "5 minute read",
+    updated: "January 1, 2027",
+    quickAnswer: "The couple and their families pay for the wedding itself, and guests pay for their own travel and rooms. That is the custom for a destination wedding. A venue with its own lodging changes one part of it.",
+    sections: [
+      {
+        id: "guests",
+        heading: "Destination wedding etiquette puts travel on guests",
+        paragraphs: [
+          "Wedding guests pay their own airfare and rooms at a destination wedding. The couple pays for the ceremony, the reception and usually a rehearsal dinner or welcome party. The Emily Post Institute lists \"Transportation to and from the wedding\" and \"Lodging expenses and meals\" under guests' expenses in its guide to [the traditional division of wedding expenses](https://emilypost.com/advice/wedding-expenses-the-traditional-division).",
+          "Destination wedding planner Jamie Chang of Mango Muse Events put it this way to [WeddingWire](https://www.weddingwire.com/wedding-ideas/who-pays-for-what-in-a-destination-wedding): \"everything they'd pay for on a vacation is what they'd pay for at the destination wedding.\"",
+          "Destination weddings are common enough that most guests know the custom. In [The Knot's survey](https://images.theknot.com/rules/2026/the-knot-real-weddings-study-data-read-out-2026.pdf) of 10,474 US couples married in 2025, 17% had one."
+        ]
+      },
+      {
+        id: "party",
+        heading: "The wedding party's rooms are a gray area",
+        paragraphs: [
+          "The two biggest etiquette sources disagree about attendants. The Emily Post Institute's page on [wedding attendants](https://emilypost.com/advice/wedding-attendants) says attendants pay for their own transportation and that \"Wedding hosts should provide the accommodations.\" [The Knot](https://www.theknot.com/content/destination-weddings-who-pays) lists travel and accommodation among the things bridesmaids and groomsmen pay for.",
+          "We would house the people you asked to stand beside you. They are already paying for wedding attire and airfare."
+        ]
+      },
+      {
+        id: "venue",
+        heading: "A venue with its own rooms changes the question",
+        paragraphs: [
+          "When the beds come with the venue, some rooms are part of your booking whether a guest fills them or not. A hotel room a guest chooses is different.",
+          "One reply in a [Reddit thread on charging guests](https://www.reddit.com/r/weddingplanning/comments/14599ls/comment/jnjo7kd/) for a weekend venue drew the line clearly: \"If the rooms must be paid for in order for you to have your wedding at this place, then they aren't accommodation fees. They are venue fees.\"",
+          "We agree. A room you must pay for to hold the wedding is your cost, and an optional room is the guest's."
+        ]
+      },
+      {
+        id: "ways",
+        heading: "Three ways to handle rooms at the venue",
+        table: {
+          headers: ["Approach", "How it works", "Works when", "The risk"],
+          rows: [
+            ["You cover every room", "The rooms are part of your wedding budget", "The group is small and the budget allows", "The largest bill lands on you"],
+            ["You split the cost", "You cover the wedding party and family, and other guests pay a set share", "The venue's rate per bed beats local hotels", "You collect money from friends while planning"],
+            ["Guests pay for their own room", "Each guest takes a room at a stated price, or books a hotel", "Rooms are optional and priced fairly", "Empty rooms may fall back on you"]
+          ]
+        }
+      },
+      {
+        id: "couples",
+        heading: "What couples say about charging guests",
+        paragraphs: [
+          "Couples on Reddit are split on charging guests. One [commenter in r/Weddingsunder10k](https://www.reddit.com/r/Weddingsunder10k/comments/104goyq/comment/j36oju3/) wrote, \"The lodging is optional and cheaper than other options. Plus, super convenient. I don't think anyone would be offended.\"",
+          "Collecting money from 25 friends while you plan is real work, so set one payment date and one way to pay.",
+          "Some guests cannot pay and will not say so early. Offer help to that guest quietly, and never on the group thread."
+        ]
+      },
+      {
+        id: "blocks",
+        heading: "Hotel room blocks rarely fit a small wedding",
+        paragraphs: [
+          "A hotel room block is built for a big guest list. The Knot's [room block guide](https://www.theknot.com/content/hotel-room-blocks-101) warns that \"Some hotels state that a minimum of 10–15 rooms must be reserved per night.\"",
+          "Planner Michelle Durpetti explains the catch in the same guide: contract blocks \"often require a minimum number of rooms to be booked or the couple may be financially responsible for the unused rooms.\"",
+          "A wedding of 20 guests needs about ten hotel rooms in total. We would skip the hotel block at that size and send guests a short list of places to stay, like the one in our guide to [getting to Whitefish for a wedding](/guides/getting-to-whitefish-montana-wedding)."
+        ]
+      },
+      {
+        id: "tell",
+        heading: "Tell guests the cost before they book flights",
+        paragraphs: [
+          "Guests decide whether to come once they know the cost."
+        ],
+        bullets: [
+          "State the price per night and the number of nights on the invitation or the wedding website.",
+          "Say which rooms you are covering, so nobody has to ask.",
+          "Give one date by which guests confirm a room.",
+          "Name a hotel in town for guests who prefer their own space."
+        ]
+      },
+      {
+        id: "ranch",
+        heading: "How rooms work at North Star Ranch",
+        paragraphs: [
+          "Up to 30 guests sleep on our property near Whitefish, in a five-bedroom chalet, four cabins and an eight-room lodge. The rooms are quoted with the venue for your dates.",
+          "Ask us whether your quote covers every room or lets guests book their own. That one answer decides which of the three approaches fits. Our [wedding guest room planner](/tools/wedding-guest-room-planner) lets you place each guest in a real room first.",
+          "We compare other [Montana wedding venues with lodging](/guides/montana-wedding-venues-with-lodging) in a separate guide. See [what a wedding at North Star Ranch includes](/whats-included), and dates start on our [Montana micro wedding venue](/) page."
+        ]
+      }
+    ],
+    faqs: [],
+    related: ["montana-wedding-venues-with-lodging", "getting-to-whitefish-montana-wedding", "how-much-does-a-small-wedding-cost"],
+    category: "planning",
+    social: "/social/guides.jpg"
+  },
+  {
+    slug: "outdoor-wedding-rain-plan",
+    layout: "ul",
+    eyebrow: "Weather planning",
+    title: "Outdoor wedding rain plan",
+    seoTitle: "Outdoor Wedding Rain Plan | Rain Odds by Date, Tents and the Lightning Rule | North Star Ranch",
+    description: "An outdoor wedding rain plan needs a backup space, a deadline and one decider. See rain odds by date near Whitefish, local tent facts and the lightning rule.",
+    hero: "/images/north-star-ranch-great-room.jpg",
+    heroAlt: "The Great Room at North Star Ranch, the indoor backup space for a rainy wedding day",
+    readTime: "6 minute read",
+    updated: "January 1, 2027",
+    quickAnswer: "An outdoor wedding rain plan is a backup plan you set before the wedding week: a space you have already chosen, a deadline for the call and one person who makes it. In the mountains it also needs a lightning rule, because a tent is no shelter from lightning.",
+    sections: [
+      {
+        id: "odds",
+        heading: "Rain odds by date near Whitefish",
+        paragraphs: [
+          "Early June is the wettest time of year in Whitefish, and early August is the driest. The table shows how many days out of 100 had measurable rain around each date, from [NOAA's 1991 to 2020 normals](https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals) for its Whitefish station.",
+          "Our [Whitefish wedding weather and sunset by date](/tools/whitefish-wedding-weather-by-date) tool gives the same figures for any date you pick."
+        ],
+        table: {
+          headers: ["Date", "Days with rain, out of 100", "Normal high", "Normal low"],
+          rows: [
+            ["June 8", "47", "68°F", "44°F"],
+            ["July 4", "34", "76°F", "48°F"],
+            ["August 2", "20", "84°F", "51°F"],
+            ["September 1", "24", "75°F", "44°F"],
+            ["September 25", "25", "65°F", "38°F"]
+          ]
+        }
+      },
+      {
+        id: "backups",
+        heading: "The three backups a wedding can use",
+        bullets: [
+          "An indoor room at the venue is the only backup that also works in lightning.",
+          "A tent keeps the outdoor look, and it has to be reserved long before any forecast exists.",
+          "A covered porch or pavilion suits a short ceremony for a small group, with umbrellas for the walk and dinner moved indoors."
+        ],
+        paragraphs: [
+          "We would choose a venue with a real room indoors over any tent. Ask to see that room set for your guest count before you sign."
+        ]
+      },
+      {
+        id: "lightning",
+        heading: "A tent is not safe in lightning",
+        paragraphs: [
+          "Summer storms in the mountains bring lightning, and a tent does not protect anyone from it. The [National Weather Service](https://www.weather.gov/safety/lightning-tips) defines safe shelter as \"a substantial building with electricity or plumbing or an enclosed, metal-topped vehicle with windows up.\"",
+          "Its [Event Ready Guide](https://www.weather.gov/media/crh/eventready/Event_Ready_Guide.pdf) says that \"Lightning is a threat to anyone outside of a solid, fully enclosed structure.\"",
+          "The rule for going back out is just as plain: \"Stay in safe shelter at least 30 minutes after you hear the last sound of thunder.\" Build that half hour into the day's schedule."
+        ]
+      },
+      {
+        id: "tents",
+        heading: "Flathead Valley tents book a year ahead",
+        paragraphs: [
+          "Tents here are reserved long before the wedding. [Barn Door Event Rentals](https://www.barndooreventrentals.com/faq) in Columbia Falls tells couples, \"we suggest to make your reservations one year in advance, some months in the Flathead Valley are booked two years in advance.\"",
+          "Side walls are a separate line. The same company's [tent page](https://www.barndooreventrentals.com/tents) states that \"Sidewalls are not automatically included with your tent rental,\" and that walls added after the tent is up are charged at three times the standard rate.",
+          "That company requires every tent to be staked, so ask the venue where stakes can go and where the buried water lines run."
+        ]
+      },
+      {
+        id: "call",
+        heading: "Make the call the day before",
+        paragraphs: [
+          "A forecast is only useful in the last week. National Weather Service point forecasts reach seven days out, and the agency notes that \"uncertainty is higher farther out in time.\"",
+          "We would name one person to decide, and set the deadline at noon the day before. Caterers and rental crews need that time to move tables."
+        ],
+        steps: [
+          "Seven days out, start reading the point forecast for the venue's location.",
+          "Three days out, tell vendors which plan is likely.",
+          "At noon the day before, the decider makes the call and one message goes to guests.",
+          "On the day, watch for thunder and follow the 30-minute rule."
+        ]
+      },
+      {
+        id: "smoke",
+        heading: "Wildfire smoke needs a plan too",
+        paragraphs: [
+          "Smoke can reach northwest Montana in late summer, even from fires in other states. Montana's [Department of Environmental Quality](https://deq.mt.gov/files/Air/AirQuality/Documents/ActivityGuidelinesWildfireSmokeEventsGeneralPublic2025.pdf) advises hosts to \"Consider moving practices and events indoors\" when the Air Quality Index is between 101 and 150.",
+          "Above 150, the same guidance says to \"Reschedule events or relocate to an area with good air quality.\" An indoor room covers smoke as well as rain."
+        ]
+      },
+      {
+        id: "limits",
+        heading: "What a rain plan cannot fix",
+        paragraphs: [
+          "A rain plan saves the dinner and the dancing. It cannot bring back a mountain view hidden by cloud, so plan a second set of portraits for the next morning.",
+          "A ceremony inside Glacier National Park has no fallback at all. The park's [wedding permit page](https://www.nps.gov/glac/planyourvisit/weddings.htm) says, \"Weather can change rapidly; no indoor alternatives are provided.\" Our [Glacier National Park wedding](/guides/glacier-national-park-micro-wedding) guide covers the permit rules.",
+          "Insurance does not pay for ordinary rain either. We explain what it does cover in [wedding insurance in Montana](/guides/wedding-insurance-montana)."
+        ]
+      },
+      {
+        id: "ranch",
+        heading: "The rain plan at North Star Ranch",
+        paragraphs: [
+          "At North Star Ranch, the reception moves into the Great Room when the weather turns. Guests who sleep on the property do not drive through a storm to reach a hotel.",
+          "Ask us how the Great Room sets up for your guest count, and ask to stand in it on your visit. See [what a wedding at North Star Ranch includes](/whats-included).",
+          "See the ranch and ask about dates on our [Montana micro wedding venue](/) page."
+        ]
+      }
+    ],
+    faqs: [],
+    related: ["best-time-of-year-for-montana-micro-wedding", "wedding-insurance-montana", "questions-to-ask-a-wedding-venue"],
+    category: "planning",
+    social: "/social/guides.jpg"
+  },
+  {
+    slug: "how-much-does-a-small-wedding-cost",
+    layout: "ul",
+    eyebrow: "Wedding budget",
+    title: "How much does a small wedding cost?",
+    seoTitle: "How Much Does a Small Wedding Cost? | $17,100 Average for Up to 50 Guests | North Star Ranch",
+    description: "A small wedding of 1 to 50 guests averaged $17,100 in The Knot's 2026 study. See spending by guest count, which costs shrink with the list and which do not.",
+    hero: "/images/north-star-ranch-cabin-dining.jpg",
+    heroAlt: "Dining table in a guest cabin at North Star Ranch, set for a small group",
+    readTime: "6 minute read",
+    updated: "January 1, 2027",
+    quickAnswer: "A small wedding costs $17,100 on average, according to The Knot 2026 Real Weddings Study of couples with 1 to 50 guests. That is half of the $34,200 average wedding cost, so the bill falls more slowly than the guest list.",
+    sections: [
+      {
+        id: "count",
+        heading: "Average wedding cost by guest count",
+        paragraphs: [
+          "Couples with 1 to 50 guests spent less in every category The Knot reports by guest count. The figures come from its [Real Weddings Study](https://images.theknot.com/rules/2026/the-knot-real-weddings-study-data-read-out-2026.pdf) and its [cost article](https://www.theknot.com/content/average-wedding-cost), from 10,474 US couples married in 2025, and each average counts only couples who hired that vendor."
+        ],
+        table: {
+          headers: ["Cost", "1 to 50 guests", "51 to 100 guests", "Over 100 guests"],
+          rows: [
+            ["Whole wedding", "$17,100", "$27,200", "$43,300"],
+            ["Venue", "$6,500", "$10,400", "$16,000"],
+            ["Photography", "$2,000", "$2,700", "$3,500"],
+            ["Flowers", "$1,600", "$2,400", "$3,300"],
+            ["Planner", "$1,700", "$1,900", "$2,300"],
+            ["DJ", "$1,200", "$1,600", "$1,900"],
+            ["Cake", "$360", "$470", "$620"]
+          ]
+        }
+      },
+      {
+        id: "slower",
+        heading: "The bill falls slower than the guest list",
+        paragraphs: [
+          "A wedding with a quarter of the guests does not cost a quarter of the money. The planner's average barely moves between the smallest weddings and the middle group, from $1,700 to $1,900.",
+          "One bride planning for 25 guests [wrote on Reddit](https://www.reddit.com/r/weddingplanning/comments/1imzq0f/comment/mc6r7xa/), \"Nothing besides food/drink total is cheaper because we have a small wedding.\" Her comment drew 252 votes.",
+          "The study shows she is partly right. Smaller weddings did spend less on photography and music. The study does not say whether they booked fewer hours or cheaper vendors."
+        ]
+      },
+      {
+        id: "scale",
+        heading: "The costs that follow the guest count",
+        paragraphs: [
+          "Food and drink are the lines that shrink with the list. The Knot puts catering at $80 per head on average, and its [cake guide](https://www.theknot.com/content/how-much-do-wedding-cakes-cost) notes that \"Most wedding cakes are priced by the slice.\"",
+          "Rentals, invitations and favors follow the count too. Florist Robyn Hunter of Songbird Floristry [told The Knot](https://www.theknot.com/content/average-cost-wedding-flowers), \"The larger the guest count, the more table decor is needed.\""
+        ]
+      },
+      {
+        id: "math",
+        heading: "A wedding budget for 100 guests and for 25",
+        paragraphs: [
+          "We priced the same vendors at both guest counts, using The Knot's averages for weddings of all sizes. Take a photographer at $3,000, a dress at $2,100, a planner at $2,100, a DJ at $1,800, the groom's attire at $330, hair and makeup at $300 and an officiant at $260. Those lines total $9,890 at any guest count.",
+          "Catering at $80 per head adds $8,000 for 100 guests and $2,000 for 25. The total goes from $17,890 to $11,890.",
+          "The number of guests fell by 75% and the bill fell by 34%. Per guest, these lines go from about $179 to about $476. The venue is left out, because many venues bundle the catering into their price."
+        ]
+      },
+      {
+        id: "minimums",
+        heading: "Minimums keep a small bill from shrinking",
+        paragraphs: [
+          "Many vendors set a floor that a small group cannot get under. [The Knot](https://www.theknot.com/content/wedding-budget-ways-to-save-money) warns that some venues \"may also have a per-head minimum that requires your event to be a certain size.\"",
+          "Planner Erica Trombetti of Infinite Events describes [what happens at the tasting](https://www.theknot.com/content/save-money-wedding-venue-menu): \"you've now doubled the minimum spend and didn't have that planned in your budget.\"",
+          "Ask every venue and caterer for the minimum in writing before you compare wedding costs. Our [questions to ask a wedding venue](/guides/questions-to-ask-a-wedding-venue) list includes it."
+        ]
+      },
+      {
+        id: "five",
+        heading: "Is $5,000 enough for a wedding?",
+        paragraphs: [
+          "Yes, in our view $5,000 can be a realistic wedding budget when whole lines come off it. Cutting the guest list alone will not get there, since the average venue for 1 to 50 guests cost $6,500.",
+          "The lowest-spending quarter of couples in The Knot's study spent about $12,000 or less and still averaged 92 guests. They saved with parks or a family home, friends as officiants and their own decor."
+        ]
+      },
+      {
+        id: "saves",
+        heading: "Where a small wedding really saves",
+        bullets: [
+          "The food and bar bill is smaller, and it is the largest line that scales.",
+          "A smaller group fits places a big wedding cannot use, such as a restaurant, a home or a ranch.",
+          "A smaller wedding reception needs fewer rentals and fewer flowers."
+        ]
+      },
+      {
+        id: "ranch",
+        heading: "What a small wedding costs at North Star Ranch",
+        paragraphs: [
+          "We do not print a price list at North Star Ranch. We quote each wedding for its dates and the nights the group needs. Ask us which rooms your quote covers.",
+          "For Montana prices, our [Montana micro wedding cost](/guides/montana-micro-wedding-cost) guide breaks down a local budget, and [Montana wedding venue cost](/guides/montana-wedding-venue-cost) lists what venues publish. We compare bundles in [Montana micro wedding packages](/guides/all-inclusive-micro-wedding-packages-montana).",
+          "Ask for a quote on our [Montana micro wedding venue](/) page."
+        ]
+      }
+    ],
+    faqs: [],
+    related: ["montana-micro-wedding-cost", "montana-wedding-venue-cost", "all-inclusive-micro-wedding-packages-montana"],
+    category: "planning",
+    social: "/social/guides.jpg"
+  },
+  {
+    slug: "wedding-insurance-montana",
+    layout: "ul",
+    eyebrow: "Contracts and cover",
+    title: "Wedding insurance in Montana",
+    seoTitle: "Wedding Insurance in Montana | Cost, Rain and Wildfire Cover, Alcohol Law | North Star Ranch",
+    description: "Wedding insurance in Montana comes as liability and cancellation cover. See starting prices, why ordinary rain is excluded, and what to ask about wildfire.",
+    hero: "/images/north-star-ranch-cabin-deck-grill.jpg",
+    heroAlt: "Deck of a guest cabin at North Star Ranch near Whitefish, Montana",
+    readTime: "6 minute read",
+    updated: "January 1, 2027",
+    quickAnswer: "Wedding insurance in Montana comes in two kinds. Liability insurance pays for injury or damage at the event, and cancellation coverage pays back lost deposits when a covered cause forces you to cancel or postpone. A liability insurance policy starts between $66 and $128 on insurers' own pages.",
+    sections: [
+      {
+        id: "advice",
+        heading: "We are a venue, so check with a licensed agent",
+        paragraphs: [
+          "We host weddings, and we do not sell or advise on insurance. This page collects what insurers and Montana law say in public, so you know what to ask a licensed agent."
+        ]
+      },
+      {
+        id: "kinds",
+        heading: "The two kinds of wedding insurance",
+        paragraphs: [
+          "Liability and cancellation are separate policies that answer separate risks, and insurers often sell both as special event insurance. The [National Association of Insurance Commissioners](https://content.naic.org/article/consumer-insight-event-insurance) says liability \"provides coverage for injury or property damage to others as a result of your event.\"",
+          "Cancellation, in the same guide, \"provides coverage for expenses arising from delays, rescheduling, or cancellations due to unforeseen covered events.\" A wedding called off by choice is not one of those events."
+        ]
+      },
+      {
+        id: "cost",
+        heading: "What wedding insurance costs",
+        paragraphs: [
+          "Starting prices sit on each insurer's own website. Your price depends on the guest count, the limits and the date."
+        ],
+        table: {
+          headers: ["Insurer", "Liability starts at", "Cancellation starts at"],
+          rows: [
+            ["Wedsure", "$128 for $1 million per claim and $2 million in total", "$128"],
+            ["Markel", "$75", "$130"],
+            ["The Event Helper", "$66 for a small wedding", "No price shown"],
+            ["Progressive", "No price shown", "About $283"]
+          ]
+        }
+      },
+      {
+        id: "rain",
+        heading: "Ordinary rain is not covered",
+        paragraphs: [
+          "The cancellation policies we read pay for extreme weather and leave a wet afternoon to you. [Markel](https://www.markel.com/us/personal-insurance/event) says it plainly: \"The average summer thunderstorm would not be covered.\"",
+          "[Wedsure](https://www.wedsure.com/wedding-cancellation-insurance/) says the same: \"A rainy day doesn't qualify; coverage applies to catastrophic weather like hurricanes.\" That is why an [outdoor wedding rain plan](/guides/outdoor-wedding-rain-plan) matters more than a policy.",
+          "Insurers also set a waiting period for weather claims. The ones we read use 7 or 15 days after purchase, so buy early."
+        ]
+      },
+      {
+        id: "wildfire",
+        heading: "Wildfire and smoke: insurers disagree",
+        paragraphs: [
+          "Wildfire is the Montana question to ask first, because two insurers answer it in opposite ways. [The Event Helper](https://www.theeventhelper.com/blog-posts/wedding-cancellation-insurance---protecting-your-investment-in-your-big-day) lists \"Wildfire or smoke caused by a Wildfire\" among the things its cancellation cover does not pay for.",
+          "Wedsure's [Montana page](https://www.wedsure.com/montana-wedding-insurance/) tells couples that \"Wildfire is a real risk to Montana wedding dates, especially in summer and fall,\" and says its cancellation cover protects deposits if a fire forces a change.",
+          "Ask any insurer in writing whether the policy pays when smoke or a fire closure stops the wedding."
+        ]
+      },
+      {
+        id: "excluded",
+        heading: "What cancellation cover will not pay for",
+        bullets: [
+          "A change of heart is excluded. [WedSafe](https://wedsafe.com/Pages/wedding-cancellation-insurance-faq.aspx) states that its policy \"does not cover change of heart, nor can it be added to the policy.\"",
+          "WedSafe also excludes a health condition treated in the 12 months before you bought the policy.",
+          "The Event Helper excludes anything you already knew about when you bought the policy, and a lack of financing.",
+          "Ask an agent which exclusions apply to the policy you are quoted."
+        ]
+      },
+      {
+        id: "alcohol",
+        heading: "Alcohol and Montana law",
+        paragraphs: [
+          "Montana law can hold the person who furnishes alcohol responsible in a few cases. Under [Montana Code 27-1-710](https://mca.legmt.gov/bills/mca/title_0270/chapter_0010/part_0070/section_0100/0270-0010-0070-0100.html), those include serving a guest who was under the legal age or who \"was visibly intoxicated when furnished the alcoholic beverage.\"",
+          "Host liquor liability coverage is written for that risk, and several insurers include it with a wedding liability insurance policy. Ask a lawyer or an agent whether you, the caterer or the bartender counts as the one furnishing the drinks."
+        ]
+      },
+      {
+        id: "proof",
+        heading: "When a venue asks for proof of insurance",
+        paragraphs: [
+          "Many venues ask the couple or each vendor for a certificate of insurance before the wedding. Ask on the first call, so you can buy the policy before the deadline.",
+          "[One Reddit reply](https://www.reddit.com/r/weddingplanning/comments/1ayokvi/comment/krxboi6/) with 86 votes listed a wedding regret as \"Not getting event insurance because I got sued and it added $10k+ in legal fees to our wedding budget.\"",
+          "Our [questions to ask a wedding venue](/guides/questions-to-ask-a-wedding-venue) list covers insurance, contracts and fees."
+        ]
+      },
+      {
+        id: "skip",
+        heading: "Small deposits may not need cancellation cover",
+        paragraphs: [
+          "In our view, liability cover is worth its price for almost any wedding with alcohol. Cancellation cover is a closer call for a small wedding with small deposits.",
+          "Check what you already have first. The [Insurance Information Institute](https://www.iii.org/article/special-event-insurance) advises couples to \"Check to see whether any coverage is already provided through credit cards you might be using, or through your homeowners, auto insurance or any other policies you may already have.\""
+        ]
+      },
+      {
+        id: "ranch",
+        heading: "Insurance for a wedding at North Star Ranch",
+        paragraphs: [
+          "At North Star Ranch, couples hire their own caterer and vendors, so the insurance question covers them as well as you. Ask us in writing what insurance we need from you and your vendors.",
+          "See [what a wedding at North Star Ranch includes](/whats-included). Ask about dates on our [Montana micro wedding venue](/) page."
+        ]
+      }
+    ],
+    faqs: [],
+    related: ["questions-to-ask-a-wedding-venue", "outdoor-wedding-rain-plan", "montana-marriage-license"],
+    category: "planning",
+    social: "/social/guides.jpg"
+  },
+  {
+    slug: "how-to-tell-family-about-a-small-wedding",
+    layout: "ul",
+    eyebrow: "Family and the guest list",
+    title: "How to tell family your wedding is small",
+    seoTitle: "How to Tell Family You Are Having a Small Wedding | Words, Timing and the Guest List | North Star Ranch",
+    description: "Tell close family early and in person, give one true reason and use the same cutoff on both sides. What etiquette says, what to say and what it can cost you.",
+    hero: "/images/north-star-ranch-chalet-kitchen.jpg",
+    heroAlt: "Kitchen of the five-bedroom chalet at North Star Ranch, where a family gathers during a small wedding weekend",
+    readTime: "5 minute read",
+    updated: "January 1, 2027",
+    quickAnswer: "Tell close family yourselves, early and in person, before anyone hears it from someone else. Give one true reason and use the same cutoff on both sides of the family. Careful wording will not prevent every hurt feeling.",
+    sections: [
+      {
+        id: "why",
+        heading: "Why a short guest list surprises families",
+        paragraphs: [
+          "Most families picture a wedding far larger than yours. The average wedding in [The Knot's survey](https://images.theknot.com/rules/2026/the-knot-real-weddings-study-data-read-out-2026.pdf) of couples married in 2025 had 117 guests.",
+          "Parents often carry their own list in their heads. Psychotherapist Tina B. Tessina [told WeddingWire](https://www.weddingwire.com/wedding-ideas/how-to-tell-parents-youre-eloping), in advice to couples who elope, \"Your parents have probably been waiting all your life to see you married.\""
+        ]
+      },
+      {
+        id: "cutoff",
+        heading: "Choose the cutoff before you tell anyone",
+        paragraphs: [
+          "A clear rule is easier to explain than a list of names. Planner Sarah Joy McKenzie of Hand in Hand Weddings and Events [told WeddingWire](https://www.weddingwire.com/wedding-ideas/the-wedding-guest-list-who-makes-the-cut), \"Putting people into tiers gives you a clear cut off and makes it easier to explain if someone thinks they should be invited but aren't.\"",
+          "Use the same rule on both sides. If one aunt is invited, every aunt is invited.",
+          "For the names in the middle, planner Jamie Chang offers [one test](https://www.weddingwire.com/wedding-ideas/destination-wedding-etiquette-tips): \"If your wedding happened yesterday and you didn't invite this person, would you be sad?\""
+        ]
+      },
+      {
+        id: "words",
+        heading: "Parents hear it first, in person",
+        paragraphs: [
+          "Parents should hear the news first, from both of you."
+        ],
+        steps: [
+          "Agree on the number and the reason with your partner first.",
+          "Tell both sets of parents in person or by video, on the same day.",
+          "Say the decision as a decision, then give the one true reason.",
+          "Let them react, and do not reopen the list in that first talk.",
+          "Tell the wider family yourselves within the week, before word travels."
+        ],
+        more: { label: "Sample wording", paragraphs: [
+          "We would keep the wording short. You might say, \"We are having 20 people, all immediate family and the friends we see every month. We wanted a wedding where we can sit down with every guest.\""
+        ] }
+      },
+      {
+        id: "parents",
+        heading: "When parents want a bigger list",
+        paragraphs: [
+          "Parents who help pay often expect a say. The [Emily Post Institute](https://emilypost.com/advice/when-parents-want-a-bigger-guest-list) notes that \"each family is traditionally allotted half of the desired total guest count.\"",
+          "Its advice when talks stall is direct: \"you and your fiancé must stand your ground.\" It also suggests that parents host a second reception for their own friends."
+        ]
+      },
+      {
+        id: "parties",
+        heading: "Keep the parties to people who are invited",
+        paragraphs: [
+          "An engagement party or shower should match the wedding list. Emily Post's [rule on parties](https://emilypost.com/advice/who-to-invite-to-the-wedding-and-parties) reads, \"Anyone invited to any wedding party (office showers excepted) must also be invited to the wedding.\"",
+          "Do not send a notice that only tells people they are not invited. Share the news after the wedding, with photos, and let word of mouth do the rest."
+        ]
+      },
+      {
+        id: "cost",
+        heading: "What a small wedding can cost you",
+        paragraphs: [
+          "A short guest list can cost you invitations later. One [Reddit post](https://www.reddit.com/r/wedding/comments/1ms1qac/feeling_the_first_real_impact_of_our_microwedding/) with 4,540 votes is titled \"Feeling the first real impact of our micro-wedding - not invited to theirs because we didn't invite them.\"",
+          "Some people regret it. [One commenter](https://www.reddit.com/r/weddingplanning/comments/17x8c16/comment/k9nxe6f/) wrote, \"my friend had a tiny wedding and regretted it tremendously, cried a lot in fact.\"",
+          "The opposite regret is common too. Asked for their biggest wedding regret, [one person](https://www.reddit.com/r/weddingplanning/comments/1ayokvi/comment/krwdsfq/) answered, \"Inviting people because our parents wanted us to.\" That reply drew 184 votes."
+        ]
+      },
+      {
+        id: "later",
+        heading: "A party later for everyone else",
+        paragraphs: [
+          "A casual party after the wedding gives the wider family a place in it. Hold it in your home town a month or two later, with the photos on a screen and no gifts expected. A livestream of the ceremony helps relatives who cannot travel.",
+          "Our [elopement vs micro wedding](/guides/elopement-vs-micro-wedding) guide compares the choices, and [what is a micro wedding](/guides/what-is-a-micro-wedding) explains the guest counts people use."
+        ]
+      },
+      {
+        id: "ranch",
+        heading: "A venue's beds can set the number",
+        paragraphs: [
+          "A couple who wants every guest to sleep at the venue has a real limit to work with. At North Star Ranch up to 30 guests sleep on the property.",
+          "Our [wedding guest room planner](/tools/wedding-guest-room-planner) shows how a list fits the chalet, the cabins and the lodge. For what to do with a small group, see [micro wedding ideas](/guides/micro-wedding-ideas).",
+          "Ask about dates on our [Montana micro wedding venue](/) page."
+        ]
+      }
+    ],
+    faqs: [],
+    related: ["elopement-vs-micro-wedding", "what-is-a-micro-wedding", "who-pays-for-a-destination-wedding"],
     category: "planning",
     social: "/social/guides.jpg"
   }

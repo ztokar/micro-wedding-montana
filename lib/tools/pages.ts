@@ -26,7 +26,7 @@ export const toolPages: Guide[] = [
       ] },
       { id: "ranch", heading: "A ceremony at North Star Ranch needs no park permit", paragraphs: [
         "We are private land, 34.3 miles from the park entrance. A ceremony on our lawn has no park permit and no two-hour limit.",
-        "Many couples do both. They marry at a park site with a few people, then bring everyone back to the ranch for dinner. See how that works on our [Montana micro wedding venue](/) page, or compare other [wedding venues near Glacier National Park](/guides/wedding-venues-near-glacier-national-park)."
+        "You can do both. Marry at a park site with a few people, then bring everyone back to the ranch for the reception. See how that works on our [Montana micro wedding venue](/) page, or compare other [wedding venues near Glacier National Park](/guides/wedding-venues-near-glacier-national-park)."
       ] }
     ],
     related: ["glacier-national-park-micro-wedding", "wedding-venues-near-glacier-national-park", "lake-mcdonald-wedding"]
@@ -51,7 +51,7 @@ export const toolPages: Guide[] = [
         "The Glacier National Park entrance is less than 45 minutes from the ranch, so the park works as a day trip. We would put it on the day before or the day after, and never on the wedding morning."
       ] },
       { id: "ranch", heading: "One property keeps the timeline short", paragraphs: [
-        "At North Star Ranch the welcome dinner, the ceremony and the beds share 40 acres, so no row on the plan says shuttle. Up to 30 guests sleep on the property.",
+        "At North Star Ranch the welcome dinner, the ceremony and the beds share 40 acres. Up to 30 guests sleep on the property, and those guests need no shuttle.",
         "See the [Montana wedding venues with lodging](/guides/montana-wedding-venues-with-lodging) we compare, or ask about dates on our [Montana micro wedding](/) page."
       ] }
     ],
@@ -77,8 +77,8 @@ export const toolPages: Guide[] = [
         "The planner saves the list in your own browser. We never see the names, and there is no sign-up."
       ] },
       { id: "ranch", heading: "When the group is larger than 30", paragraphs: [
-        "Downtown Whitefish is 8 miles from the ranch, so extra guests can stay in town and drive out for the day.",
-        "The beds and spaces are listed on [what a wedding at North Star Ranch includes](/whats-included). We compare more [Montana wedding venues with lodging](/guides/montana-wedding-venues-with-lodging) in a guide, and you can ask about dates on our [Montana micro wedding venue](/) page."
+        "Downtown Whitefish is 8 miles from the ranch, so extra guests can stay in town and drive out for the day. Our guide to [who pays for a destination wedding](/guides/who-pays-for-a-destination-wedding) covers how couples split the cost of rooms.",
+        "See [what a wedding at North Star Ranch includes](/whats-included). We compare more [Montana wedding venues with lodging](/guides/montana-wedding-venues-with-lodging) in a guide, and you can ask about dates on our [Montana micro wedding venue](/) page."
       ] }
     ],
     related: ["montana-wedding-venues-with-lodging", "getting-to-whitefish-montana-wedding", "wedding-welcome-bag-ideas"]
@@ -104,8 +104,8 @@ export const toolPages: Guide[] = [
         "Our [wedding weekend timeline builder](/tools/wedding-weekend-timeline-builder) turns the sunset time into a full plan, and the [best time of year for a Montana micro wedding](/guides/best-time-of-year-for-montana-micro-wedding) guide compares the seasons."
       ] },
       { id: "ranch", heading: "The Great Room is our rain plan", paragraphs: [
-        "A normal is an average, and any single day can break it. Dinner and dancing move into the Great Room when the weather turns.",
-        "The spaces are listed on [what a wedding at North Star Ranch includes](/whats-included). Ask about your dates on our [Montana micro wedding venue](/) page."
+        "Any single day can differ from the normal. The reception moves into the Great Room when the weather turns. Our [outdoor wedding rain plan](/guides/outdoor-wedding-rain-plan) guide covers tents, lightning and smoke.",
+        "See [what a wedding at North Star Ranch includes](/whats-included). Ask about your dates on our [Montana micro wedding venue](/) page."
       ] }
     ],
     related: ["best-time-of-year-for-montana-micro-wedding", "montana-micro-wedding-itinerary", "glacier-national-park-micro-wedding"]

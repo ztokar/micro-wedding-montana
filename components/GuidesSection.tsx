@@ -30,7 +30,8 @@ const GROUPS: { title: string; note: string; slugs: string[] }[] = [
     slugs: [
       "what-is-a-micro-wedding", "montana-micro-wedding-planning-timeline", "montana-micro-wedding-itinerary",
       "best-time-of-year-for-montana-micro-wedding", "montana-micro-wedding-cost", "micro-wedding-ideas",
-      "wedding-welcome-bag-ideas",
+      "wedding-welcome-bag-ideas", "how-much-does-a-small-wedding-cost", "who-pays-for-a-destination-wedding",
+      "outdoor-wedding-rain-plan", "wedding-insurance-montana", "how-to-tell-family-about-a-small-wedding",
     ],
   },
   {

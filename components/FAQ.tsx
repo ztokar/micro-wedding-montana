@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     question: 'What happens if it rains on the wedding day?',
-    answer: 'Dinner and dancing move into the Great Room, our indoor space. Ask us how the Great Room sets up for your guest count.',
+    answer: 'The reception moves into the Great Room, our indoor space. Ask us how the Great Room sets up for your guest count.',
   },
   {
     question: 'Do you plan or cater the wedding?',
