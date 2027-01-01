@@ -3650,7 +3650,7 @@ export const guides: Guide[] = [
     heroAlt: "Dining table in a guest cabin at North Star Ranch, set for a small group",
     readTime: "6 minute read",
     updated: "January 1, 2027",
-    quickAnswer: "A small wedding costs $17,100 on average, according to The Knot 2026 Real Weddings Study of couples with 1 to 50 guests. That is half of the $34,200 average wedding cost, so the bill falls more slowly than the guest list. By our math below, the same vendors for 25 guests come to about $11,890 before the venue.",
+    quickAnswer: "A small wedding costs $17,100 on average, according to The Knot 2026 Real Weddings Study of couples with 1 to 50 guests. That is half of the $34,200 average wedding cost, so the bill falls more slowly than the guest list. Budgets vary widely, and a quarter of all couples in that study spent about $12,000 or less.",
     sections: [
       {
         id: "count",
@@ -3750,7 +3750,7 @@ export const guides: Guide[] = [
     heroAlt: "Deck of a guest cabin at North Star Ranch near Whitefish, Montana",
     readTime: "6 minute read",
     updated: "January 1, 2027",
-    quickAnswer: "Wedding insurance in Montana comes in two kinds. Liability insurance pays for injury or damage at the event, and cancellation coverage pays back lost deposits when a covered cause forces you to cancel or postpone. Liability starts between $66 and $128 on insurers' own pages, and we would buy it for any wedding that serves alcohol.",
+    quickAnswer: "Wedding insurance in Montana comes in two kinds. Liability insurance pays for injury or damage at the event, and cancellation coverage pays back lost deposits when a covered cause forces you to cancel or postpone. Liability starts between $66 and $128 on insurers' own pages. Most couples buy it because a venue or vendor contract asks for proof, and we would buy it for any wedding that serves alcohol.",
     sections: [
       {
         id: "kinds",
