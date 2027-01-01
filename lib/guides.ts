@@ -3650,7 +3650,7 @@ export const guides: Guide[] = [
     heroAlt: "Dining table in a guest cabin at North Star Ranch, set for a small group",
     readTime: "6 minute read",
     updated: "January 1, 2027",
-    quickAnswer: "A small wedding costs $17,100 on average, according to The Knot 2026 Real Weddings Study of couples with 1 to 50 guests. That is half of the $34,200 average wedding cost, so the bill falls more slowly than the guest list. By our math below, a wedding for 25 guests runs from about $11,900 before the venue to about $18,400 with an average small-wedding venue.",
+    quickAnswer: "A small wedding costs $17,100 on average, according to The Knot 2026 Real Weddings Study of couples with 1 to 50 guests. That is half of the $34,200 average wedding cost, so the bill falls more slowly than the guest list. For 25 guests, expect about $12,000 to $18,400 by our math below.",
     sections: [
       {
         id: "count",
@@ -3755,7 +3755,7 @@ export const guides: Guide[] = [
     sections: [
       {
         id: "kinds",
-        heading: "The two kinds of wedding insurance",
+        heading: "The two kinds of cover",
         paragraphs: [
           "Liability and cancellation are separate policies that answer separate risks. Insurers also call them special event insurance. The [National Association of Insurance Commissioners](https://content.naic.org/article/consumer-insight-event-insurance) says liability \"provides coverage for injury or property damage to others as a result of your event.\"",
           "Cancellation, in the same guide, \"provides coverage for expenses arising from delays, rescheduling, or cancellations due to unforeseen covered events.\" A wedding called off by choice is not one of those events."
@@ -3763,7 +3763,7 @@ export const guides: Guide[] = [
       },
       {
         id: "cost",
-        heading: "What wedding insurance costs",
+        heading: "What a policy costs",
         paragraphs: [
           "Starting prices sit on each insurer's own website. Your price depends on the guest count, the limits and the date."
         ],
@@ -3826,7 +3826,7 @@ export const guides: Guide[] = [
         id: "skip",
         heading: "Do you need wedding insurance?",
         paragraphs: [
-          "You need wedding insurance when your venue or a vendor contract asks for it. Without that clause it is your choice, and we would still buy liability cover for any wedding that serves alcohol.",
+          "You need it when your venue or a vendor contract asks for it. Without that clause it is your choice, and we would still buy liability cover for any wedding that serves alcohol.",
           "Cancellation cover is a closer call for a small wedding with small deposits. Both kinds are sold online by the insurers in the table above, and a local insurance agent can quote them too.",
           "Check what you already have first. The [Insurance Information Institute](https://www.iii.org/article/special-event-insurance) advises couples to \"Check to see whether any coverage is already provided through credit cards you might be using, or through your homeowners, auto insurance or any other policies you may already have.\""
         ]
