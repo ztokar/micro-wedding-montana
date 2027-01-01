@@ -85,8 +85,8 @@ export default function RootLayout({
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "48.4108",
-      "longitude": "-114.3356"
+      "latitude": "48.4198",
+      "longitude": "-114.4524"
     },
     "image": "https://microweddingmontana.com/images/ranch-hero.jpg",
     "amenityFeature": [

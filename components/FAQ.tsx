@@ -25,6 +25,22 @@ const faqs = [
     question: 'Does the Montana micro wedding venue have onsite lodging?',
     answer: 'North Star Ranch has onsite lodging across a five-bedroom chalet, four cabins, and an eight-room lodge. Ask which accommodations are available for your dates.',
   },
+  {
+    question: 'How many guests can sleep at the ranch?',
+    answer: 'Up to 30 guests sleep on the property, across the five-bedroom chalet, four cabins and eight-room lodge.',
+  },
+  {
+    question: 'What happens if it rains on the wedding day?',
+    answer: 'Dinner and dancing move into the Great Room, our indoor space. Ask us how the Great Room sets up for your guest count.',
+  },
+  {
+    question: 'Do you plan or cater the wedding?',
+    answer: 'You choose and hire your own planner, caterer and other vendors. We rent you the ranch and its lodging, and we can point you to local caterers.',
+  },
+  {
+    question: 'How is a wedding at North Star Ranch priced?',
+    answer: 'We quote for your dates and the nights you need. The whole ranch can be rented for a wedding weekend.',
+  },
 ];
 
 export default function FAQ() {

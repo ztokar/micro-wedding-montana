@@ -2,12 +2,13 @@
 
 import { Heart } from 'lucide-react';
 import Link from 'next/link';
+import { moneyLinks, moreMoneyLinks, ranchLinks, toolLinks } from '@/lib/nav';
 
 export default function Footer() {
   return (
     <footer className="bg-earth-900 text-cream py-16">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="grid md:grid-cols-3 gap-12 mb-12">
+        <div className="grid gap-12 mb-12 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div>
             <h3 className="text-2xl font-display font-light mb-4 flex items-center gap-2">
@@ -19,22 +20,37 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Quick Links */}
+          {/* Venue pages */}
           <div>
-            <h4 className="text-lg font-medium mb-4 text-cream">Quick Links</h4>
+            <h4 className="text-lg font-medium mb-4 text-cream">Venues and packages</h4>
+            <ul className="space-y-3">
+              {[...moneyLinks, ...moreMoneyLinks].map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="text-earth-300 hover:text-cream transition-colors">{l.label}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Planning */}
+          <div>
+            <h4 className="text-lg font-medium mb-4 text-cream">Plan the wedding</h4>
             <ul className="space-y-3">
               <li>
-                <Link href="/#vision" className="text-earth-300 hover:text-cream transition-colors">
-                  Our Vision
-                </Link>
+                <Link href="/guides" className="text-earth-300 hover:text-cream transition-colors">Planning guides</Link>
               </li>
+              {toolLinks.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="text-earth-300 hover:text-cream transition-colors">{l.label}</Link>
+                </li>
+              ))}
+              {ranchLinks.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="text-earth-300 hover:text-cream transition-colors">{l.label}</Link>
+                </li>
+              ))}
               <li>
-                <Link href="/guides" className="text-earth-300 hover:text-cream transition-colors">Planning Guides</Link>
-              </li>
-              <li>
-                <Link href="/#contact" className="text-earth-300 hover:text-cream transition-colors">
-                  Contact
-                </Link>
+                <Link href="/#contact" className="text-earth-300 hover:text-cream transition-colors">Check availability</Link>
               </li>
             </ul>
           </div>

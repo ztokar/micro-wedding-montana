@@ -13,7 +13,7 @@ export default function LodgingSection() {
         </div>
         <div className="space-y-5 text-lg leading-8 text-earth-800">
           <p>
-            At North Star Ranch the group stays in one place after the last toast. Our 40 acres hold a five-bedroom chalet with five full baths, four cabins with kitchenettes and 450-square-foot decks, and an eight-room lodge where every room has its own bath.
+            At North Star Ranch the group stays in one place after the last toast. Our 40 acres hold a five-bedroom chalet with five full baths, four cabins with kitchenettes and 450-square-foot decks, and an eight-room lodge where every room has its own bath. Up to 30 guests sleep on the property.
           </p>
           <p>
             In our view, a cabin makes a great guest room at a Montana wedding: a door to close, a kitchenette for the morning after, and a deck for the first coffee.

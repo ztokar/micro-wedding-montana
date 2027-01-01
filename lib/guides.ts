@@ -1362,7 +1362,7 @@ export const guides: Guide[] = [
         id: "north-star-ranch",
         heading: "Anchor the wedding weekend at North Star Ranch",
         paragraphs: [
-          "At North Star Ranch the welcome dinner, the ceremony and the beds share 40 private acres near Whitefish, with a five-bedroom chalet, four cabins and the eight-room lodge.",
+          "At North Star Ranch the welcome dinner, the ceremony and the beds share 40 private acres near Whitefish, with a five-bedroom chalet, four cabins and the eight-room lodge. We compare other [wedding venues with lodging in Montana](/guides/montana-wedding-venues-with-lodging).",
           "See how a [Montana micro wedding](/) works here.",
           "[Ask about your dates](/#contact) and we will tell you what the ranch can host."
         ]
@@ -1755,7 +1755,7 @@ export const guides: Guide[] = [
         id: "base",
         heading: "Give Your Elopement Day a Home Base Near Whitefish",
         paragraphs: [
-          "An elopement near Glacier often means a long wedding day. One couple on Reddit got ready at a rental and then drove an hour and a half to their ceremony spot. Having your room, your meal, and a warm place to wait out rain in one location takes pressure off the whole trip.",
+          "An elopement near Glacier often means a long wedding day. One couple on Reddit got ready at a rental and then drove an hour and a half to their ceremony spot. Having your room, your meal, and a warm place to wait out rain in one location takes pressure off the whole trip. We also list [Montana venues with lodging](/guides/montana-wedding-venues-with-lodging).",
           "North Star Ranch works well for this. It is private land 8 miles from downtown Whitefish and less than 45 minutes from the Glacier entrance, bordering forest land on two sides. You can hold the ceremony on the lawn with no park permit, stay in a cabin or the five-bedroom chalet, and bring a few family members who get their own rooms in the lodge.",
           "Still deciding how small to go? Compare [elopement vs micro wedding](/guides/elopement-vs-micro-wedding) side by side. [Ask North Star Ranch about elopement dates](/#contact), or compare other [venues near the park](/guides/wedding-venues-near-glacier-national-park)."
         ],
@@ -1821,7 +1821,7 @@ export const guides: Guide[] = [
         id: "cost",
         heading: "What an Elopement and a Micro Wedding Cost",
         paragraphs: [
-          "An elopement usually costs less, because there is no guest meal and no reception space. A micro wedding still costs about half of an average wedding.",
+          "An elopement usually costs less, because there is no guest meal and no reception space. A micro wedding still costs about half of an average wedding. We compare [Montana micro wedding packages](/guides/all-inclusive-micro-wedding-packages-montana) in another guide.",
           "Real Glacier couples on Reddit spent $722 for a dozen people by staying at a hostel and cooking their own food, and $6,561 for an elopement with just a photographer and an officiant."
         ],
         figure: { src: "/images/guides/elopement-vs-micro-wedding-cost.png", mobileSrc: "/images/guides/elopement-vs-micro-wedding-cost-mobile.png", alt: "Bar chart comparing real Glacier elopement costs with The Knot's average costs for small and all weddings", caption: "Sources: Reddit couples in [r/GlacierNationalPark](https://www.reddit.com/r/GlacierNationalPark/comments/1gjkd19/wedding_advice/) and [r/Eloping](https://www.reddit.com/r/Eloping/comments/1ft1nnp/we_did_it_glacier_national_park/); [The Knot 2026 Real Weddings Study](https://www.theknot.com/content/average-wedding-cost).", width: 1800, height: 770 },
@@ -2092,7 +2092,7 @@ export const guides: Guide[] = [
         id: "printable",
         heading: "Printable Venue Question List",
         paragraphs: [
-          "Every question on this page fits on two printed pages. Bring a copy to each tour and write the answers beside them."
+          "Every question on this page fits on two printed pages. Bring a copy to each tour and write the answers beside them. We also have a guide to [small wedding venues in Montana](/guides/small-wedding-venues-in-montana)."
         ],
         download: { label: "Download the PDF", href: "/downloads/montana-wedding-venue-questions.pdf", note: "Questions to Ask a Wedding Venue in Montana, two pages, free." },
         figure: { src: "/images/guides/questions-to-ask-a-wedding-venue-montana.png", mobileSrc: "/images/guides/questions-to-ask-a-wedding-venue-montana-mobile.png", alt: "Infographic of six Montana questions to ask a wedding venue: smoke, fire, bears, winter roads, park permits and airport distance", width: 1800, height: 848 }
@@ -2101,7 +2101,8 @@ export const guides: Guide[] = [
         id: "fit",
         heading: "How North Star Ranch Answers the Big Ones",
         paragraphs: [
-          "Here is how North Star Ranch near Whitefish answers the questions couples ask most. Ask for anything else on your first call. We compare [wedding venues in Whitefish](/guides/whitefish-wedding-venues) by guest count, lodging and price."
+          "Here is how North Star Ranch near Whitefish answers the questions couples ask most. Ask for anything else on your first call. We compare [wedding venues in Whitefish](/guides/whitefish-wedding-venues) by guest count, lodging and price.",
+          "Our home page shows our [Montana micro wedding venue](/)."
         ],
         table: {
           headers: ["Question", "North Star Ranch"],
@@ -2255,7 +2256,7 @@ export const guides: Guide[] = [
         heading: "Lodging Changes the Real Total",
         paragraphs: [
           "For a destination wedding, a buyout looks expensive until you count the beds. Highland Hill Farms lists $19,500 for a three-night weekend with lodging for up to 30 guests. By our math, that is $650 per guest for three nights, venue included.",
-          "A venue-only rental sends guests to hotels each night, and that cost lands on them. Compare the full trip, not the rental line."
+          "A venue-only rental sends guests to hotels each night, and that cost lands on them. Compare the full trip, not the rental line. We list the [Montana wedding venues with lodging](/guides/montana-wedding-venues-with-lodging) in one guide."
         ],
         image: { src: "/images/north-star-ranch-chalet-kitchen.jpg", alt: "Chalet kitchen and dining table with a stone fireplace at North Star Ranch", caption: "The five-bedroom chalet at North Star Ranch, one of the places guests stay on the property." }
       },
@@ -2382,7 +2383,7 @@ export const guides: Guide[] = [
         id: "distances",
         heading: "Kalispell to Glacier, Whitefish and the Airport",
         paragraphs: [
-          "Kalispell is a short drive from everything a destination group needs. Couples planning a Glacier park wedding hold any catered wedding reception outside the park, because catered food is not allowed at park ceremony sites."
+          "Kalispell is a short drive from everything a destination group needs. Couples planning a Glacier park wedding hold any catered wedding reception outside the park, because catered food is not allowed at park ceremony sites. We list the [wedding venues near Glacier National Park](/guides/wedding-venues-near-glacier-national-park) too."
         ],
         table: {
           headers: ["Route", "Distance", "Source"],
@@ -2417,7 +2418,7 @@ export const guides: Guide[] = [
         id: "north-star",
         heading: "A Private Option Near Whitefish: North Star Ranch",
         paragraphs: [
-          "If your group wants to stay together, North Star Ranch near Whitefish puts the wedding and the beds on one private 40-acre property. Guests stay in a five-bedroom chalet, four cabins and an eight-room lodge.",
+          "If your group wants to stay together, North Star Ranch near Whitefish puts the wedding and the beds on one private 40-acre property. Guests stay in a five-bedroom chalet, four cabins and an eight-room lodge. We compare more [Montana wedding venues with lodging](/guides/montana-wedding-venues-with-lodging) in a separate guide.",
           "The ranch is 8 miles from downtown Whitefish, 7.5 miles from Whitefish Lake State Park, 25 minutes from Glacier Park International Airport and less than 45 minutes from Glacier National Park. Its lawn has mountain views toward Glacier. [Check dates at North Star Ranch](/#contact)."
         ]
       }
@@ -2887,7 +2888,7 @@ export const guides: Guide[] = [
         id: "north-star-ranch",
         heading: "North Star Ranch, a wedding venue with lodging",
         paragraphs: [
-          "North Star Ranch is set up for the thing a rental house struggles with: a group that sleeps, eats and celebrates in one place. It is 40 private acres near Whitefish, with a five-bedroom chalet, four cabins and an eight-room lodge, and the Great Room for dinner.",
+          "North Star Ranch is set up for the thing a rental house struggles with: a group that sleeps, eats and celebrates in one place. It is 40 private acres near Whitefish, with a five-bedroom chalet, four cabins and an eight-room lodge, and the Great Room for dinner. Our guide to [small wedding venues in Montana](/guides/small-wedding-venues-in-montana) compares more places.",
           "Separate cabins and lodge rooms also give every guest a door to close. Compare other [Montana wedding venues with lodging](/guides/montana-wedding-venues-with-lodging) before you decide.", "See how a [Montana micro wedding](/) works here.", "[Ask about your dates](/#contact) and we will tell you what the ranch can host."
         ]
       }
