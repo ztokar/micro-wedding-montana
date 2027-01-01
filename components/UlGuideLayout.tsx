@@ -73,6 +73,14 @@ export default function UlGuideLayout({ guide, back, tool, children }: { guide: 
                   </table>
                 </div>
               )}
+              {section.figure && (
+                <figure className="ul-fig">
+                  <picture>
+                    {section.figure.mobileSrc && <source media="(max-width: 640px)" srcSet={section.figure.mobileSrc} />}
+                    <img src={section.figure.src} alt={section.figure.alt} width={section.figure.width} height={section.figure.height} loading="lazy" decoding="async" />
+                  </picture>
+                </figure>
+              )}
               {section.more?.paragraphs.map((p) => <p key={p.slice(0, 40)}>{renderRichText(p, p.slice(0, 24))}</p>)}
             </section>
           ))}

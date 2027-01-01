@@ -3442,7 +3442,7 @@ export const guides: Guide[] = [
     title: "Who pays for a destination wedding?",
     seoTitle: "Who Pays for a Destination Wedding? | Rooms, Travel and What Hosts Cover | North Star Ranch",
     description: "The couple pays for the wedding, and guests pay for their own travel and rooms. See what changes when the venue has lodging, and three ways to handle rooms.",
-    hero: "/images/north-star-ranch-cabin-living.jpg",
+    hero: "/images/guides/who-pays-for-a-destination-wedding-guest-cabin-north-star-ranch.jpg",
     heroAlt: "Living room of a guest cabin at North Star Ranch, where wedding guests stay on the property",
     readTime: "5 minute read",
     updated: "January 1, 2027",
@@ -3539,8 +3539,8 @@ export const guides: Guide[] = [
     title: "Outdoor wedding rain plan",
     seoTitle: "Outdoor Wedding Rain Plan | Rain Odds by Date, Tents and the Lightning Rule | North Star Ranch",
     description: "An outdoor wedding rain plan needs a backup space, a deadline and one decider. See rain odds by date near Whitefish, local tent facts and the lightning rule.",
-    hero: "/images/north-star-ranch-great-room.jpg",
-    heroAlt: "The Great Room at North Star Ranch, the indoor backup space for a rainy wedding day",
+    hero: "/images/guides/outdoor-wedding-rain-plan-indoor-great-room-north-star-ranch.jpg",
+    heroAlt: "Outdoor wedding rain plan: the Great Room at North Star Ranch, the indoor backup space for the reception",
     readTime: "6 minute read",
     updated: "January 1, 2027",
     quickAnswer: "An outdoor wedding rain plan is a backup plan you set before the wedding week: a space you have already chosen, a deadline for the call and one person who makes it. In the mountains it also needs a lightning rule, because a tent is no shelter from lightning.",
@@ -3567,9 +3567,9 @@ export const guides: Guide[] = [
         id: "backups",
         heading: "The three backups a wedding can use",
         bullets: [
-          "An indoor room at the venue is the only backup that also works in lightning.",
+          "An indoor ceremony and reception space at the venue is the only backup that also works in lightning.",
           "A tent keeps the outdoor look, and it has to be reserved long before any forecast exists.",
-          "A covered porch or pavilion suits a short ceremony for a small group, with umbrellas for the walk and dinner moved indoors."
+          "A covered porch or pavilion suits a short outdoor ceremony for a small group, with umbrellas for the walk and the cocktail hour and dinner moved indoors."
         ],
         paragraphs: [
           "We would choose a venue with a real room indoors over any tent. Ask to see that room set for your guest count before you sign."
@@ -3598,12 +3598,12 @@ export const guides: Guide[] = [
         heading: "Make the call the day before",
         paragraphs: [
           "A forecast is only useful in the last week. National Weather Service point forecasts reach seven days out, and the agency notes that \"uncertainty is higher farther out in time.\"",
-          "We would name one person to decide, and set the deadline at noon the day before. Caterers and rental crews need that time to move tables."
+          "We would name one person to decide, ideally the wedding planner, and set the deadline at noon the day before. Caterers and rental crews need that time to move tables."
         ],
         steps: [
           "Seven days out, start reading the point forecast for the venue's location.",
           "Three days out, tell vendors which plan is likely.",
-          "At noon the day before, the decider makes the call and one message goes to guests.",
+          "At noon the day before, the decider makes the call and one message goes to guests and the wedding party.",
           "On the day, watch for thunder and follow the 30-minute rule."
         ]
       },
@@ -3619,7 +3619,7 @@ export const guides: Guide[] = [
         id: "limits",
         heading: "What a rain plan cannot fix",
         paragraphs: [
-          "A rain plan saves the dinner and the dancing. It cannot bring back a mountain view hidden by cloud, so plan a second set of portraits for the next morning.",
+          "A rain plan saves the dinner and the dancing. It cannot bring back a mountain view hidden by cloud, so plan a second set of wedding photos for the next morning.",
           "A ceremony inside Glacier National Park has no fallback at all. The park's [wedding permit page](https://www.nps.gov/glac/planyourvisit/weddings.htm) says, \"Weather can change rapidly; no indoor alternatives are provided.\" Our [Glacier National Park wedding](/guides/glacier-national-park-micro-wedding) guide covers the permit rules.",
           "Insurance does not pay for ordinary rain either. We explain what it does cover in [wedding insurance in Montana](/guides/wedding-insurance-montana)."
         ]
@@ -3646,7 +3646,7 @@ export const guides: Guide[] = [
     title: "How much does a small wedding cost?",
     seoTitle: "How Much Does a Small Wedding Cost? | $17,100 Average for Up to 50 Guests | North Star Ranch",
     description: "A small wedding of 1 to 50 guests averaged $17,100 in The Knot's 2026 study. See spending by guest count, which costs shrink with the list and which do not.",
-    hero: "/images/north-star-ranch-cabin-dining.jpg",
+    hero: "/images/guides/small-wedding-cost-cabin-dining-table-north-star-ranch.jpg",
     heroAlt: "Dining table in a guest cabin at North Star Ranch, set for a small group",
     readTime: "6 minute read",
     updated: "January 1, 2027",
@@ -3669,7 +3669,8 @@ export const guides: Guide[] = [
             ["DJ", "$1,200", "$1,600", "$1,900"],
             ["Cake", "$360", "$470", "$620"]
           ]
-        }
+        },
+        figure: { src: "/images/guides/small-wedding-cost-by-guest-count.png", mobileSrc: "/images/guides/small-wedding-cost-by-guest-count-mobile.png", alt: "Chart of average wedding cost by guest count: $17,100 for 1 to 50 guests, $27,200 for 51 to 100 and $43,300 for over 100, from The Knot 2026 Real Weddings Study", width: 1200, height: 425 }
       },
       {
         id: "slower",
@@ -3745,7 +3746,7 @@ export const guides: Guide[] = [
     title: "Wedding insurance in Montana",
     seoTitle: "Wedding Insurance in Montana | Cost, Rain and Wildfire Cover, Alcohol Law | North Star Ranch",
     description: "Wedding insurance in Montana comes as liability and cancellation cover. See starting prices, why ordinary rain is excluded, and what to ask about wildfire.",
-    hero: "/images/north-star-ranch-cabin-deck-grill.jpg",
+    hero: "/images/guides/wedding-insurance-montana-cabin-deck-north-star-ranch.jpg",
     heroAlt: "Deck of a guest cabin at North Star Ranch near Whitefish, Montana",
     readTime: "6 minute read",
     updated: "January 1, 2027",
@@ -3856,7 +3857,7 @@ export const guides: Guide[] = [
     title: "How to tell family your wedding is small",
     seoTitle: "How to Tell Family You Are Having a Small Wedding | Words, Timing and the Guest List | North Star Ranch",
     description: "Tell close family early and in person, give one true reason and use the same cutoff on both sides. What etiquette says, what to say and what it can cost you.",
-    hero: "/images/north-star-ranch-chalet-kitchen.jpg",
+    hero: "/images/guides/small-wedding-family-chalet-kitchen-north-star-ranch.jpg",
     heroAlt: "Kitchen of the five-bedroom chalet at North Star Ranch, where a family gathers during a small wedding weekend",
     readTime: "5 minute read",
     updated: "January 1, 2027",
@@ -3893,14 +3894,14 @@ export const guides: Guide[] = [
           "Tell the wider family yourselves within the week, before word travels."
         ],
         more: { label: "Sample wording", paragraphs: [
-          "We would keep the wording short. You might say, \"We are having 20 people, all immediate family and the friends we see every month. We wanted a wedding where we can sit down with every guest.\""
+          "We would keep the wording short. You might say, \"We are having 20 people, all immediate family and the friends we see every month. We wanted a wedding day where we can sit down with every guest.\""
         ] }
       },
       {
         id: "parents",
         heading: "When parents want a bigger list",
         paragraphs: [
-          "Parents who help pay often expect a say. The [Emily Post Institute](https://emilypost.com/advice/when-parents-want-a-bigger-guest-list) notes that \"each family is traditionally allotted half of the desired total guest count.\"",
+          "Parents who help pay often expect a say in the wedding planning. The [Emily Post Institute](https://emilypost.com/advice/when-parents-want-a-bigger-guest-list) notes that \"each family is traditionally allotted half of the desired total guest count.\"",
           "Its advice when talks stall is direct: \"you and your fiancé must stand your ground.\" It also suggests that parents host a second reception for their own friends."
         ]
       },

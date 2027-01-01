@@ -235,3 +235,4 @@ h1, h2, h3, h4, h5, h6 {
 .tl-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .site-menu:not([open])>ul{display:none}
 .tl-more:not([open])>ul{display:none}
+.ul-fig{margin:24px 0 0}.ul-fig img{display:block;width:100%;height:auto;border:1px solid var(--ul-line)}
