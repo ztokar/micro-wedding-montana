@@ -49,8 +49,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     headline: guide.title,
     description: guide.description,
     dateModified: guide.updated ? new Date(guide.updated).toISOString().slice(0, 10) : "2026-06-14",
-    author: { "@type": "Organization", name: "North Star Ranch" },
-    publisher: { "@type": "Organization", name: "North Star Ranch" },
+    author: { "@id": "https://microweddingmontana.com/#organization" },
+    publisher: { "@id": "https://microweddingmontana.com/#organization" },
     image: `https://microweddingmontana.com${guide.social ?? `/social/${guide.slug}.jpg`}`,
     mainEntityOfPage: `https://microweddingmontana.com/guides/${guide.slug}`
   };

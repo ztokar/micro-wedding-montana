@@ -214,7 +214,10 @@ export default function GuideLayout({ guide }: { guide: Guide }) {
             </div>
             <div className="flex flex-col justify-end">
               <p className="mb-8 max-w-xl text-lg leading-8 text-sage-100">North Star Ranch sits on forty private acres, eight miles from downtown Whitefish, with onsite lodging and room for a destination group to spend real time together.</p>
-              <Link href="/#contact" className="w-fit border border-white px-7 py-3 text-sm font-semibold uppercase tracking-[0.18em] transition-colors hover:bg-white hover:text-sage-900">Check availability</Link>
+              <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
+  <Link href="/#contact" className="w-fit border border-white px-7 py-3 text-sm font-semibold uppercase tracking-[0.18em] transition-colors hover:bg-white hover:text-sage-900">Check availability</Link>
+                <Link href="/about" className="inline-flex min-h-[48px] items-center text-sm font-medium text-sage-100 underline decoration-sage-300 underline-offset-4 hover:text-white">About North Star Ranch</Link>
+              </div>
             </div>
           </div>
         </section>

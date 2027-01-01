@@ -4,6 +4,7 @@ import SiteHeader from "@/components/SiteHeader";
 import Footer from "@/components/Footer";
 import { renderRichText } from "@/components/GuideLayout";
 import type { Guide } from "@/lib/guides";
+import { guideMap } from "@/lib/guides";
 
 // The Unfair Links article layout (house style section 6, set 2026-12-02): back link, H1, banner card,
 // one text column, the closing call line. No contents box, no FAQ block, no source list, no photo breaks.
@@ -16,7 +17,11 @@ function richItem(text: string, key: string): ReactNode[] {
   return [<strong key={`${key}-b`}>{m[1]}</strong>, sep, ...renderRichText(m[2], key)];
 }
 
-export default function UlGuideLayout({ guide }: { guide: Guide }) {
+type Back = { href: string; label: string };
+
+export default function UlGuideLayout({ guide, back, children }: { guide: Guide; back?: Back; children?: ReactNode }) {
+  const b = back ?? { href: "/guides", label: "Montana micro wedding guides" };
+  const related = guide.related.map((slug) => guideMap[slug]).filter(Boolean);
   return (
     <main className="bg-cream">
       {/* The site header is white text over a photo; on this light layout it sits on a dark band of its own height. */}
@@ -24,7 +29,7 @@ export default function UlGuideLayout({ guide }: { guide: Guide }) {
         <SiteHeader />
       </div>
       <article className="ul-article">
-        <Link className="ul-back" href="/guides"><span aria-hidden="true">&larr;</span> Montana micro wedding guides</Link>
+        <Link className="ul-back" href={b.href}><span aria-hidden="true">&larr;</span> {b.label}</Link>
         <h1>{guide.title}</h1>
         <figure className="ul-cover">
           <div className="ul-cover-t" aria-hidden="true">
@@ -68,6 +73,24 @@ export default function UlGuideLayout({ guide }: { guide: Guide }) {
               {section.more?.paragraphs.map((p) => <p key={p.slice(0, 40)}>{renderRichText(p, p.slice(0, 24))}</p>)}
             </section>
           ))}
+          {children}
+          {related.length > 0 && (
+            <nav className="ul-more" aria-label="Keep planning">
+              <p className="ul-more-k">Keep planning</p>
+              <ul>
+                {related.map((r) => (
+                  <li key={r.slug}>
+                    <Link href={`/guides/${r.slug}`}><span>{r.title}</span><span aria-hidden="true">&rarr;</span></Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
+          {!back && (
+            <p className="ul-about">
+              Written by North Star Ranch, a private 40-acre ranch near Whitefish, Montana. Read more <Link href="/about">about North Star Ranch</Link>.
+            </p>
+          )}
           <p className="ul-call">
             Questions about your dates? Call North Star Ranch at <a href="tel:+14062257268">(406) 225-7268</a>.
           </p>

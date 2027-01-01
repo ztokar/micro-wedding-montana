@@ -13,4 +13,9 @@ export const moreMoneyLinks = [
 
 export const toolLinks: { href: string; label: string }[] = [];
 
-export const ranchLinks: { href: string; label: string }[] = [];
+export const ranchLinks: { href: string; label: string }[] = [
+  { href: "/about", label: "About North Star Ranch" },
+  { href: "/reviews", label: "North Star Ranch reviews" },
+  { href: "/whats-included", label: "What a wedding includes" },
+  { href: "/listings-and-press", label: "Listings and press" },
+];

@@ -67,49 +67,55 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const BASE = "https://microweddingmontana.com";
+  // One connected set of business details for the whole site: the ranch, and this site as its publication.
   const schemaData = {
     "@context": "https://schema.org",
-    "@type": "WeddingVenue",
-    "name": "North Star Ranch",
-    "description": "Intimate Montana micro wedding venue near Whitefish and Glacier National Park",
-    "url": "https://microweddingmontana.com",
-    "logo": "https://microweddingmontana.com/icon.png",
-    "telephone": "+1-406-225-7268",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "355 Beaver Lake Rd",
-      "addressLocality": "Whitefish",
-      "addressRegion": "MT",
-      "postalCode": "59937",
-      "addressCountry": "US"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "48.4198",
-      "longitude": "-114.4524"
-    },
-    "image": "https://microweddingmontana.com/images/ranch-hero.jpg",
-    "amenityFeature": [
+    "@graph": [
       {
-        "@type": "LocationFeatureSpecification",
-        "name": "40-acre private ranch"
+        "@type": ["WeddingVenue", "LodgingBusiness"],
+        "@id": `${BASE}/#organization`,
+        "name": "North Star Ranch",
+        "description": "North Star Ranch is a private 40-acre ranch near Whitefish, Montana, where a small wedding group celebrates and sleeps on one property.",
+        "url": `${BASE}/`,
+        "logo": `${BASE}/icon.png`,
+        "image": `${BASE}/images/ranch-hero.jpg`,
+        "telephone": "+1-406-225-7268",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "355 Beaver Lake Rd",
+          "addressLocality": "Whitefish",
+          "addressRegion": "MT",
+          "postalCode": "59937",
+          "addressCountry": "US"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": "48.4198", "longitude": "-114.4524" },
+        "areaServed": { "@type": "State", "name": "Montana", "sameAs": "https://www.wikidata.org/wiki/Q1212" },
+        "sameAs": [
+          "https://www.northstarranch.co",
+          "https://www.google.com/maps/search/?api=1&query=North+Star+Ranch+Whitefish&query_place_id=ChIJSWi7ngJnZlMR4VJORM_l2SE",
+          "https://www.instagram.com/north_star_ranch_whitefish/",
+          "https://www.facebook.com/northstarranchwhitefish",
+          "https://www.linkedin.com/company/north-star-ranch-llc"
+        ],
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "40 private acres bordering Flathead National Forest" },
+          { "@type": "LocationFeatureSpecification", "name": "Onsite lodging for up to 30 guests" },
+          { "@type": "LocationFeatureSpecification", "name": "Five-bedroom chalet, four cabins and an eight-room lodge" },
+          { "@type": "LocationFeatureSpecification", "name": "Ceremony lawn and indoor Great Room" }
+        ],
+        "subjectOf": [{ "@id": `${BASE}/about#webpage` }]
       },
       {
-        "@type": "LocationFeatureSpecification",
-        "name": "Mountain views"
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "Intimate ceremony space"
+        "@type": "WebSite",
+        "@id": `${BASE}/#website`,
+        "name": "Montana Micro Wedding",
+        "alternateName": "Micro Wedding Montana",
+        "url": `${BASE}/`,
+        "publisher": { "@id": `${BASE}/#organization` },
+        "about": { "@type": "DefinedTerm", "name": "Micro wedding", "description": "A small wedding built around a close group of guests." }
       }
     ]
-  };
-  const websiteSchema = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Montana Micro Wedding",
-    "alternateName": "Micro Wedding Montana",
-    "url": "https://microweddingmontana.com/"
   };
 
   return (
@@ -118,10 +124,6 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
       </head>
       <body className="font-body">

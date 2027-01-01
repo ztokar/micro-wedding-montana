@@ -43,6 +43,11 @@ export default function Authority() {
             Its five-bedroom chalet, four cabins, and eight-room lodge give destination groups
             a place to stay together near Glacier National Park and Glacier Park International Airport.
           </p>
+          <p className="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-3 text-base">
+            <a href="/about" className="inline-flex min-h-[48px] items-center font-medium text-sage-800 underline decoration-sage-400 underline-offset-4">About North Star Ranch</a>
+            <a href="/reviews" className="inline-flex min-h-[48px] items-center font-medium text-sage-800 underline decoration-sage-400 underline-offset-4">North Star Ranch reviews</a>
+            <a href="/whats-included" className="inline-flex min-h-[48px] items-center font-medium text-sage-800 underline decoration-sage-400 underline-offset-4">What a wedding includes</a>
+          </p>
         </motion.div>
       </div>
     </section>

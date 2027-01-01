@@ -745,7 +745,7 @@ export const guides: Guide[] = [
       { question: "Can we cater a dinner at a private venue near Whitefish?", answer: "Yes. Local caterers such as Great Northwest Catering serve weddings and private events at outside venues, so you can host the dinner at the ranch instead of a restaurant." },
       { question: "What is a good welcome-night spot for wedding guests?", answer: "A brewery or taproom works well when guests arrive at different times. Whitefish has several downtown, including Bonsai Brewing Project and Spotted Bear Spirits, within a few blocks of each other." }
     ],
-    related: ["montana-micro-wedding-itinerary", "whitefish-montana-wedding-vendors", "things-to-do-in-whitefish-mt-wedding-guests"]
+    related: ["small-wedding-venues-in-montana", "montana-micro-wedding-itinerary", "whitefish-montana-wedding-vendors"]
   },
   {
     slug: "whitefish-montana-wedding-vendors",
@@ -917,7 +917,7 @@ export const guides: Guide[] = [
       { question: "Where can I get a custom wedding dress near Whitefish?", answer: "Hannah Jane Couture in Kalispell lists custom gowns. Book an appointment and ask how long a custom gown takes." },
       { question: "Can I combine dress shopping with a North Star Ranch visit?", answer: "Yes. Confirm the ranch visit first and book one salon appointment. Leave real driving time between Kalispell and Whitefish." }
     ],
-    related: ["whitefish-montana-wedding-vendors", "montana-micro-wedding-itinerary", "whitefish-montana-micro-wedding"],
+    related: ["small-wedding-venues-in-montana", "whitefish-montana-wedding-vendors", "whitefish-montana-micro-wedding"],
     sources: [
       { label: "Mimi's Bridal", url: "https://www.mimisbridalmontana.com/" },
       { label: "Hannah Jane Couture: contact and appointments", url: "https://www.hannahjanecouture.com/contact" },
@@ -1043,7 +1043,7 @@ export const guides: Guide[] = [
       { question: "Do Whitefish photographers also work in Glacier National Park?", answer: "Some do, but don't assume it. Name the exact portrait or ceremony location, ask about current permission rules, and review work made in similar light and weather." },
       { question: "Does North Star Ranch include a photographer or videographer?", answer: "No. Couples hire the camera team directly. The ranch is the private venue and lodging base." }
     ],
-    related: ["whitefish-montana-wedding-vendors", "glacier-national-park-micro-wedding", "montana-micro-wedding-cost"]
+    related: ["small-wedding-venues-in-montana", "glacier-national-park-micro-wedding", "whitefish-montana-wedding-vendors"]
   },
   {
     slug: "montana-micro-wedding-cost",
@@ -3355,7 +3355,7 @@ export const guides: Guide[] = [
       }
     ],
     faqs: [],
-    related: ["glacier-national-park-micro-wedding", "montana-elopement", "elopement-ideas"],
+    related: ["glacier-national-park-micro-wedding", "wedding-venues-near-glacier-national-park", "montana-elopement"],
     category: "planning",
     social: "/social/guides.jpg"
   },
@@ -3431,7 +3431,7 @@ export const guides: Guide[] = [
       }
     ],
     faqs: [],
-    related: ["montana-marriage-license", "elopement-ideas", "montana-elopement"],
+    related: ["wedding-venues-near-glacier-national-park", "montana-marriage-license", "montana-elopement"],
     category: "planning",
     social: "/social/guides.jpg"
   }
