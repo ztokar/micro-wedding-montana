@@ -42,6 +42,7 @@ export default function DateCard() {
         ))}
       </form>
       <div className="tl-out" aria-live="polite">
+        <h2 className="tl-vh">Your results</h2>
         <div className="tl-cols">
           {cards.map((c, i) => c ? (
             <section key={i} className="tl-col">

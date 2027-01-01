@@ -52,6 +52,7 @@ export default function RoomPlanner() {
         <div className="tl-actions tl-actions-form"><button type="submit">Add to room</button></div>
       </form>
       <div className="tl-out" aria-live="polite">
+        <h2 className="tl-vh">Your results</h2>
         <p className="tl-sum"><strong>{total} of 30</strong> beds planned.</p>
         {total > 30 && <p className="tl-warn">The ranch sleeps up to 30 guests. Move {total - 30} {total - 30 === 1 ? "guest" : "guests"} to a hotel in Whitefish, 8 miles away.</p>}
         {total === 0 && <p>Add your first guest above. The list stays on this device, and nothing is sent to us.</p>}

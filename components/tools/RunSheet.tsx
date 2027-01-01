@@ -77,6 +77,7 @@ export default function RunSheet() {
         <label className="tl-check"><input type="checkbox" checked={brunch} onChange={(e) => setBrunch(e.target.checked)} /><span>Farewell brunch the morning after</span></label>
       </form>
       <div className="tl-out" aria-live="polite">
+        <h2 className="tl-vh">Your results</h2>
         <div className="tl-tabs" role="group" aria-label="Which copy to show">
           <button type="button" aria-pressed={view === "guest"} onClick={() => setView("guest")}>Guest copy</button>
           <button type="button" aria-pressed={view === "vendor"} onClick={() => setView("vendor")}>Vendor copy</button>

@@ -3446,7 +3446,7 @@ export const guides: Guide[] = [
     heroAlt: "Living room of a guest cabin at North Star Ranch, where wedding guests stay on the property",
     readTime: "5 minute read",
     updated: "January 1, 2027",
-    quickAnswer: "The couple and their families pay for the wedding itself, and guests pay for their own travel and rooms. That is the custom for a destination wedding. A venue with its own lodging changes one part of it.",
+    quickAnswer: "The couple and their families pay for the wedding itself, and guests pay for their own travel and rooms. A venue with its own rooms changes one part of that custom.",
     sections: [
       {
         id: "guests",
@@ -3454,7 +3454,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Wedding guests pay their own airfare and rooms at a destination wedding. The couple pays for the ceremony, the reception and usually a rehearsal dinner or welcome party. The Emily Post Institute lists \"Transportation to and from the wedding\" and \"Lodging expenses and meals\" under guests' expenses in its guide to [the traditional division of wedding expenses](https://emilypost.com/advice/wedding-expenses-the-traditional-division).",
           "Destination wedding planner Jamie Chang of Mango Muse Events put it this way to [WeddingWire](https://www.weddingwire.com/wedding-ideas/who-pays-for-what-in-a-destination-wedding): \"everything they'd pay for on a vacation is what they'd pay for at the destination wedding.\"",
-          "Destination weddings are common enough that most guests know the custom. In [The Knot's survey](https://images.theknot.com/rules/2026/the-knot-real-weddings-study-data-read-out-2026.pdf) of 10,474 US couples married in 2025, 17% had one."
+          "In [The Knot's survey](https://images.theknot.com/rules/2026/the-knot-real-weddings-study-data-read-out-2026.pdf) of 10,474 US couples married in 2025, 17% had a destination wedding."
         ]
       },
       {
@@ -3612,7 +3612,7 @@ export const guides: Guide[] = [
         heading: "Wildfire smoke needs a plan too",
         paragraphs: [
           "Smoke can reach northwest Montana in late summer, even from fires in other states. Montana's [Department of Environmental Quality](https://deq.mt.gov/files/Air/AirQuality/Documents/ActivityGuidelinesWildfireSmokeEventsGeneralPublic2025.pdf) advises hosts to \"Consider moving practices and events indoors\" when the Air Quality Index is between 101 and 150.",
-          "Above 150, the same guidance says to \"Reschedule events or relocate to an area with good air quality.\" An indoor room covers smoke as well as rain."
+          "Above 150, the same guidance says to \"Reschedule events or relocate to an area with good air quality.\""
         ]
       },
       {
@@ -3650,7 +3650,7 @@ export const guides: Guide[] = [
     heroAlt: "Dining table in a guest cabin at North Star Ranch, set for a small group",
     readTime: "6 minute read",
     updated: "January 1, 2027",
-    quickAnswer: "A small wedding costs $17,100 on average, according to The Knot 2026 Real Weddings Study of couples with 1 to 50 guests. That is half of the $34,200 average wedding cost, so the bill falls more slowly than the guest list.",
+    quickAnswer: "A small wedding costs $17,100 on average, according to The Knot 2026 Real Weddings Study of couples with 1 to 50 guests. That is half of the $34,200 average wedding cost, so the bill falls more slowly than the guest list. By our math below, the same vendors for 25 guests come to about $11,890 before the venue.",
     sections: [
       {
         id: "count",
@@ -3677,7 +3677,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "A wedding with a quarter of the guests does not cost a quarter of the money. The planner's average barely moves between the smallest weddings and the middle group, from $1,700 to $1,900.",
           "One bride planning for 25 guests [wrote on Reddit](https://www.reddit.com/r/weddingplanning/comments/1imzq0f/comment/mc6r7xa/), \"Nothing besides food/drink total is cheaper because we have a small wedding.\" Her comment drew 252 votes.",
-          "The study shows she is partly right. Smaller weddings did spend less on photography and music. The study does not say whether they booked fewer hours or cheaper vendors."
+          "The study shows she is partly right. Small weddings did spend less on photography and music. The study does not say whether they booked fewer hours or cheaper vendors."
         ]
       },
       {
@@ -3703,14 +3703,14 @@ export const guides: Guide[] = [
         paragraphs: [
           "Many vendors set a floor that a small group cannot get under. [The Knot](https://www.theknot.com/content/wedding-budget-ways-to-save-money) warns that some venues \"may also have a per-head minimum that requires your event to be a certain size.\"",
           "Planner Erica Trombetti of Infinite Events describes [what happens at the tasting](https://www.theknot.com/content/save-money-wedding-venue-menu): \"you've now doubled the minimum spend and didn't have that planned in your budget.\"",
-          "Ask every venue and caterer for the minimum in writing before you compare wedding costs. Our [questions to ask a wedding venue](/guides/questions-to-ask-a-wedding-venue) list includes it."
+          "Ask every venue and caterer for the minimum in writing before you compare prices. Our [questions to ask a wedding venue](/guides/questions-to-ask-a-wedding-venue) list includes it."
         ]
       },
       {
         id: "five",
         heading: "Is $5,000 enough for a wedding?",
         paragraphs: [
-          "Yes, in our view $5,000 can be a realistic wedding budget when whole lines come off it. Cutting the guest list alone will not get there, since the average venue for 1 to 50 guests cost $6,500.",
+          "Yes, in our view $5,000 can be enough when whole lines come off the budget. Cutting the guest list alone will not get there, since the average venue for 1 to 50 guests cost $6,500.",
           "The lowest-spending quarter of couples in The Knot's study spent about $12,000 or less and still averaged 92 guests. They saved with parks or a family home, friends as officiants and their own decor."
         ]
       },
@@ -3749,20 +3749,13 @@ export const guides: Guide[] = [
     heroAlt: "Deck of a guest cabin at North Star Ranch near Whitefish, Montana",
     readTime: "6 minute read",
     updated: "January 1, 2027",
-    quickAnswer: "Wedding insurance in Montana comes in two kinds. Liability insurance pays for injury or damage at the event, and cancellation coverage pays back lost deposits when a covered cause forces you to cancel or postpone. A liability insurance policy starts between $66 and $128 on insurers' own pages.",
+    quickAnswer: "Wedding insurance in Montana comes in two kinds. Liability insurance pays for injury or damage at the event, and cancellation coverage pays back lost deposits when a covered cause forces you to cancel or postpone. Liability starts between $66 and $128 on insurers' own pages, and we would buy it for any wedding that serves alcohol.",
     sections: [
-      {
-        id: "advice",
-        heading: "We are a venue, so check with a licensed agent",
-        paragraphs: [
-          "We host weddings, and we do not sell or advise on insurance. This page collects what insurers and Montana law say in public, so you know what to ask a licensed agent."
-        ]
-      },
       {
         id: "kinds",
         heading: "The two kinds of wedding insurance",
         paragraphs: [
-          "Liability and cancellation are separate policies that answer separate risks, and insurers often sell both as special event insurance. The [National Association of Insurance Commissioners](https://content.naic.org/article/consumer-insight-event-insurance) says liability \"provides coverage for injury or property damage to others as a result of your event.\"",
+          "Liability and cancellation are separate policies that answer separate risks. Insurers also call them special event insurance. The [National Association of Insurance Commissioners](https://content.naic.org/article/consumer-insight-event-insurance) says liability \"provides coverage for injury or property damage to others as a result of your event.\"",
           "Cancellation, in the same guide, \"provides coverage for expenses arising from delays, rescheduling, or cancellations due to unforeseen covered events.\" A wedding called off by choice is not one of those events."
         ]
       },
@@ -3815,7 +3808,7 @@ export const guides: Guide[] = [
         heading: "Alcohol and Montana law",
         paragraphs: [
           "Montana law can hold the person who furnishes alcohol responsible in a few cases. Under [Montana Code 27-1-710](https://mca.legmt.gov/bills/mca/title_0270/chapter_0010/part_0070/section_0100/0270-0010-0070-0100.html), those include serving a guest who was under the legal age or who \"was visibly intoxicated when furnished the alcoholic beverage.\"",
-          "Host liquor liability coverage is written for that risk, and several insurers include it with a wedding liability insurance policy. Ask a lawyer or an agent whether you, the caterer or the bartender counts as the one furnishing the drinks."
+          "Host liquor liability coverage is written for that risk, and several insurers include it with a liability policy. Ask a lawyer or an agent whether you, the caterer or the bartender counts as the one furnishing the drinks."
         ]
       },
       {
@@ -3831,8 +3824,15 @@ export const guides: Guide[] = [
         id: "skip",
         heading: "Small deposits may not need cancellation cover",
         paragraphs: [
-          "In our view, liability cover is worth its price for almost any wedding with alcohol. Cancellation cover is a closer call for a small wedding with small deposits.",
+          "Cancellation cover is a closer call for a small wedding with small deposits.",
           "Check what you already have first. The [Insurance Information Institute](https://www.iii.org/article/special-event-insurance) advises couples to \"Check to see whether any coverage is already provided through credit cards you might be using, or through your homeowners, auto insurance or any other policies you may already have.\""
+        ]
+      },
+      {
+        id: "advice",
+        heading: "We are a venue, so check with a licensed agent",
+        paragraphs: [
+          "We host weddings, and we do not sell or advise on insurance. This page collects what insurers and Montana law say in public, so you know what to ask a licensed agent."
         ]
       },
       {

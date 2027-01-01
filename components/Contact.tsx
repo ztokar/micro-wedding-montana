@@ -33,18 +33,22 @@ export default function Contact() {
             animate={isVisible ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.8 }}
           >
-            <p className="text-sm tracking-[0.3em] uppercase text-sage-300 font-body mb-6">
-              Let's Connect
-            </p>
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-light mb-8 leading-tight">
-              Begin Your
-              <span className="block italic font-normal mt-2 text-cream">Montana Journey</span>
+              Ask for a Quote
+              <span className="block italic font-normal mt-2 text-cream">for Your Dates</span>
             </h2>
-            <p className="text-lg text-sage-100 leading-relaxed mb-12">
-              We're honored you're considering North Star Ranch for your special day.
-              Let's talk about bringing your vision to life, whether it's an intimate elopement
-              or a celebration with your closest friends and family.
+            <p className="text-lg text-sage-100 leading-relaxed mb-6">
+              Send us your dates, your guest count and the nights you need. We reply with a quote for the ranch and its lodging, so you know the cost before you plan anything else.
             </p>
+            <figure className="mb-12 border-t border-sage-700 pt-6">
+              <blockquote className="text-lg leading-relaxed text-cream">
+                "The accommodations were spotless, and the facility was fully prepared for our group when we arrived."
+              </blockquote>
+              <figcaption className="mt-3 text-sm text-sage-200">
+                Corrinda Burke, who brought a team of 25, on Google.{' '}
+                <a href="/reviews" className="underline decoration-sage-300 underline-offset-4 hover:text-cream">Read the North Star Ranch reviews</a>
+              </figcaption>
+            </figure>
 
             <div className="space-y-6 mb-12">
               <div className="flex items-start gap-4">
@@ -76,13 +80,16 @@ export default function Contact() {
             </div>
 
             <div className="mt-12 pt-8 border-t border-sage-700">
-              <h3 className="text-xl font-light text-cream mb-4">About Our Venue</h3>
-              <ul className="space-y-3 text-sage-200">
-                <li>• 40 acres of pristine wilderness</li>
-                <li>• 25 minutes from Glacier Park Airport</li>
-                <li>• Under 45 minutes to Glacier National Park</li>
-                <li>• Chalet, cabins, and eight-room lodge onsite</li>
+              <h3 className="text-xl font-light text-cream mb-4">What you are asking about</h3>
+              <ul className="space-y-3 text-sage-100">
+                <li>The ranch is 40 private acres beside Flathead National Forest.</li>
+                <li>Up to 30 guests sleep on the property.</li>
+                <li>The airport is 25 minutes away, and Glacier National Park is less than 45.</li>
+                <li>You choose your own caterer, planner and vendors.</li>
               </ul>
+              <p className="mt-5 text-sage-100">
+                See <a href="/whats-included" className="underline decoration-sage-300 underline-offset-4 hover:text-cream">what a wedding at North Star Ranch includes</a>.
+              </p>
             </div>
           </motion.div>
 

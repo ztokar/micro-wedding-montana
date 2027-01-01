@@ -229,3 +229,9 @@ h1, h2, h3, h4, h5, h6 {
 .ul-prose .ul-more-tools a{align-items:center;padding:16px 0}
 .ul-more-t{display:block}
 .ul-more-d{display:block;font-family:var(--font-body,inherit);font-size:16px;font-weight:400;line-height:1.5;color:var(--ul-ink-soft);margin-top:4px}
+.ul-prose :is(p,li){text-wrap:pretty}
+.tl :is(h2,h3){text-wrap:balance}
+.ul-prose .tl-foot{max-width:66ch}
+.tl-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.site-menu:not([open])>ul{display:none}
+.tl-more:not([open])>ul{display:none}

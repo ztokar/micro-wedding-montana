@@ -34,6 +34,7 @@ export default function GlacierSpots() {
       </form>
 
       <div className="tl-out" aria-live="polite">
+        <h2 className="tl-vh">Your results</h2>
         <p className="tl-sum"><strong>{fits.length} of 32</strong> park sites fit {people} people in {MONTHS[month - 1]} 2027.</p>
         {fits.length === 0 && <p>No park site fits that group and month. A ceremony on private land has no park limit.</p>}
         {areas.map((area) => (
