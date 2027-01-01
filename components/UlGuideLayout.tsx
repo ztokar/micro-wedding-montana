@@ -36,7 +36,7 @@ export default function UlGuideLayout({ guide, back, tool, children }: { guide: 
           <div className="ul-cover-t" aria-hidden="true">
             <span className="r" />
             <p className="k">{guide.eyebrow}</p>
-            <p className="ct">{guide.title}</p>
+            <p className="ct" data-t={guide.title} />
             <p className="b">North Star Ranch, Whitefish, Montana</p>
           </div>
           <img src={guide.hero} alt={guide.heroAlt} width={800} height={800} fetchPriority="high" decoding="async" />
@@ -97,14 +97,15 @@ export default function UlGuideLayout({ guide, back, tool, children }: { guide: 
               </ul>
             </nav>
           )}
-          {(!back || tool) && (
-            <p className="ul-about">
-              Written by North Star Ranch, a private 40-acre ranch near Whitefish, Montana. Read more <Link href="/about">about North Star Ranch</Link>.
+          {(!back || tool) ? (
+            <p className="ul-call">
+              Written by North Star Ranch near Whitefish, Montana. Read <Link href="/about">about North Star Ranch</Link> or call <a href="tel:+14062257268">(406) 225-7268</a>.
+            </p>
+          ) : (
+            <p className="ul-call">
+              Questions about your dates? Call North Star Ranch at <a href="tel:+14062257268">(406) 225-7268</a>.
             </p>
           )}
-          <p className="ul-call">
-            Questions about your dates? Call North Star Ranch at <a href="tel:+14062257268">(406) 225-7268</a>.
-          </p>
         </div>
       </article>
       <Footer />

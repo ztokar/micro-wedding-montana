@@ -236,3 +236,4 @@ h1, h2, h3, h4, h5, h6 {
 .site-menu:not([open])>ul{display:none}
 .tl-more:not([open])>ul{display:none}
 .ul-fig{margin:24px 0 0}.ul-fig img{display:block;width:100%;height:auto;border:1px solid var(--ul-line)}
+.ul-cover-t .ct::before{content:attr(data-t)}
