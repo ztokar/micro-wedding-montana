@@ -60,6 +60,7 @@ export default function GlacierSpots() {
             </ul>
           </details>
         )}
+        <p className="tl-foot">Source: Glacier National Park, Wedding Locations table for 2026 and 2027, read on January 1, 2027. The park can change a site at any time, so confirm yours with the park before you apply.</p>
         <div className="tl-actions"><button type="button" onClick={() => window.print()}>Print this list</button></div>
       </div>
     </div>
