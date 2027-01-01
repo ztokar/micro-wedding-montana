@@ -23,10 +23,10 @@ export default function Footer() {
           {/* Venue pages */}
           <div>
             <h4 className="text-lg font-medium mb-4 text-cream">Venues and packages</h4>
-            <ul className="space-y-3">
+            <ul className="space-y-0">
               {[...moneyLinks, ...moreMoneyLinks].map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} className="text-earth-300 hover:text-cream transition-colors">{l.label}</Link>
+                  <Link href={l.href} className="inline-flex min-h-[44px] items-center text-earth-300 hover:text-cream transition-colors">{l.label}</Link>
                 </li>
               ))}
             </ul>
@@ -35,22 +35,22 @@ export default function Footer() {
           {/* Planning */}
           <div>
             <h4 className="text-lg font-medium mb-4 text-cream">Plan the wedding</h4>
-            <ul className="space-y-3">
+            <ul className="space-y-0">
               <li>
-                <Link href="/guides" className="text-earth-300 hover:text-cream transition-colors">Planning guides</Link>
+                <Link href="/guides" className="inline-flex min-h-[44px] items-center text-earth-300 hover:text-cream transition-colors">Planning guides</Link>
               </li>
               {toolLinks.map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} className="text-earth-300 hover:text-cream transition-colors">{l.label}</Link>
+                  <Link href={l.href} className="inline-flex min-h-[44px] items-center text-earth-300 hover:text-cream transition-colors">{l.label}</Link>
                 </li>
               ))}
               {ranchLinks.map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} className="text-earth-300 hover:text-cream transition-colors">{l.label}</Link>
+                  <Link href={l.href} className="inline-flex min-h-[44px] items-center text-earth-300 hover:text-cream transition-colors">{l.label}</Link>
                 </li>
               ))}
               <li>
-                <Link href="/#contact" className="text-earth-300 hover:text-cream transition-colors">Check availability</Link>
+                <Link href="/#contact" className="inline-flex min-h-[44px] items-center text-earth-300 hover:text-cream transition-colors">Check availability</Link>
               </li>
             </ul>
           </div>

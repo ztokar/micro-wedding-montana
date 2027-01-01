@@ -19,7 +19,7 @@ function richItem(text: string, key: string): ReactNode[] {
 
 type Back = { href: string; label: string };
 
-export default function UlGuideLayout({ guide, back, children }: { guide: Guide; back?: Back; children?: ReactNode }) {
+export default function UlGuideLayout({ guide, back, tool, children }: { guide: Guide; back?: Back; tool?: ReactNode; children?: ReactNode }) {
   const b = back ?? { href: "/guides", label: "Montana micro wedding guides" };
   const related = guide.related.map((slug) => guideMap[slug]).filter(Boolean);
   return (
@@ -31,6 +31,7 @@ export default function UlGuideLayout({ guide, back, children }: { guide: Guide;
       <article className="ul-article">
         <Link className="ul-back" href={b.href}><span aria-hidden="true">&larr;</span> {b.label}</Link>
         <h1>{guide.title}</h1>
+{!tool && (
         <figure className="ul-cover">
           <div className="ul-cover-t" aria-hidden="true">
             <span className="r" />
@@ -40,8 +41,10 @@ export default function UlGuideLayout({ guide, back, children }: { guide: Guide;
           </div>
           <img src={guide.hero} alt={guide.heroAlt} width={800} height={800} fetchPriority="high" decoding="async" />
         </figure>
+        )}
         <div className="ul-prose">
           {guide.quickAnswer && <p>{renderRichText(guide.quickAnswer, "lead")}</p>}
+          {tool}
           {guide.sections.map((section) => (
             <section key={section.id} id={section.id} className="ul-sec">
               <h2>{section.heading}</h2>
@@ -80,13 +83,13 @@ export default function UlGuideLayout({ guide, back, children }: { guide: Guide;
               <ul>
                 {related.map((r) => (
                   <li key={r.slug}>
-                    <Link href={`/guides/${r.slug}`}><span>{r.title}</span><span aria-hidden="true">&rarr;</span></Link>
+                    <Link href={`/guides/${r.slug}`}><span>{r.title}</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M4 10h12M11 5l5 5-5 5" /></svg></Link>
                   </li>
                 ))}
               </ul>
             </nav>
           )}
-          {!back && (
+          {(!back || tool) && (
             <p className="ul-about">
               Written by North Star Ranch, a private 40-acre ranch near Whitefish, Montana. Read more <Link href="/about">about North Star Ranch</Link>.
             </p>

@@ -23,7 +23,7 @@ export default function SiteHeader() {
               <li key={l.href}><Link href={l.href} className={item}>{l.short}</Link></li>
             ))}
           </ul>
-          <Link href="/#contact" className="border border-white/60 px-4 py-2 transition-colors hover:bg-white hover:text-earth-900">
+          <Link href="/#contact" className="inline-flex min-h-[44px] items-center border border-white/60 px-4 transition-colors hover:bg-white hover:text-earth-900">
             Inquire
           </Link>
           <details className="site-menu relative xl:hidden">

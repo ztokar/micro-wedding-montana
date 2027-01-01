@@ -11,7 +11,9 @@ export const moreMoneyLinks = [
   { href: "/guides/wedding-venues-near-glacier-national-park", label: "Wedding venues near Glacier National Park" },
 ];
 
-export const toolLinks: { href: string; label: string }[] = [];
+export const toolLinks: { href: string; label: string }[] = [
+  { href: "/tools", label: "Planning tools" },
+];
 
 export const ranchLinks: { href: string; label: string }[] = [
   { href: "/about", label: "About North Star Ranch" },
