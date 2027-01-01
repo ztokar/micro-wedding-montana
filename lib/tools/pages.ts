@@ -17,7 +17,7 @@ export const toolPages: Guide[] = [
         "Only the seven amphitheaters take larger groups, from 75 to 250 people. We would choose a shoreline site for a group of 20 and keep the amphitheaters for a crowd."
       ] },
       { id: "limit", heading: "Every park ceremony has a two-hour limit", paragraphs: [
-        "A park permit covers two hours at the site, and that includes arriving, the ceremony, photos and leaving. The application fee is $125.",
+        "A park permit covers two hours at the site, and that includes arriving, the ceremony, photos and leaving. The application fee is $125. The park takes applications up to one year before the date and recommends applying at least four weeks ahead.",
         "The park writes at most two permits a day for most sites, so popular dates go early. Our [Glacier National Park wedding](/guides/glacier-national-park-micro-wedding) guide explains the permit steps, and the [Lake McDonald wedding](/guides/lake-mcdonald-wedding) guide covers the 12 sites on the west side."
       ] },
       { id: "closures", heading: "Construction closes some sites in 2027", paragraphs: [

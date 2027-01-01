@@ -3650,7 +3650,7 @@ export const guides: Guide[] = [
     heroAlt: "Dining table in a guest cabin at North Star Ranch, set for a small group",
     readTime: "6 minute read",
     updated: "January 1, 2027",
-    quickAnswer: "A small wedding costs $17,100 on average, according to The Knot 2026 Real Weddings Study of couples with 1 to 50 guests. That is half of the $34,200 average wedding cost, so the bill falls more slowly than the guest list. Budgets vary widely, and a quarter of all couples in that study spent about $12,000 or less.",
+    quickAnswer: "A small wedding costs $17,100 on average, according to The Knot 2026 Real Weddings Study of couples with 1 to 50 guests. That is half of the $34,200 average wedding cost, so the bill falls more slowly than the guest list. By our math below, a wedding for 25 guests runs from about $11,900 before the venue to about $18,400 with an average small-wedding venue.",
     sections: [
       {
         id: "count",
@@ -3695,7 +3695,8 @@ export const guides: Guide[] = [
         paragraphs: [
           "We priced the same vendors at both guest counts, using The Knot's averages for weddings of all sizes. Take a photographer at $3,000, a dress at $2,100, a planner at $2,100, a DJ at $1,800, the groom's attire at $330, hair and makeup at $300 and an officiant at $260. Those lines total $9,890 at any guest count.",
           "Catering at $80 per head adds $8,000 for 100 guests and $2,000 for 25. The total goes from $17,890 to $11,890.",
-          "The number of guests fell by 75% and the bill fell by 34%. Per guest, these lines go from about $179 to about $476. The venue is left out, because many venues bundle the catering into their price."
+          "The number of guests fell by 75% and the bill fell by 34%. Per guest, these lines go from about $179 to about $476.",
+          "The venue comes on top. Adding The Knot's $6,500 average venue for 1 to 50 guests puts our sample budget for 25 guests at $18,390. A free or family venue keeps it near $11,890."
         ]
       },
       {
@@ -3823,9 +3824,10 @@ export const guides: Guide[] = [
       },
       {
         id: "skip",
-        heading: "Small deposits may not need cancellation cover",
+        heading: "Do you need wedding insurance?",
         paragraphs: [
-          "Cancellation cover is a closer call for a small wedding with small deposits.",
+          "You need wedding insurance when your venue or a vendor contract asks for it. Without that clause it is your choice, and we would still buy liability cover for any wedding that serves alcohol.",
+          "Cancellation cover is a closer call for a small wedding with small deposits. Both kinds are sold online by the insurers in the table above, and a local insurance agent can quote them too.",
           "Check what you already have first. The [Insurance Information Institute](https://www.iii.org/article/special-event-insurance) advises couples to \"Check to see whether any coverage is already provided through credit cards you might be using, or through your homeowners, auto insurance or any other policies you may already have.\""
         ]
       },
